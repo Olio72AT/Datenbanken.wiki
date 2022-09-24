@@ -1,4 +1,5 @@
 == Funktionen eines DBMS ==
+
 Die wesentlichen Funktionen von heutigen Datenbankmanagementsystemen sind:
 * Speicherung, Überschreibung und Löschung von Daten
 * Verwaltung der [[Metadaten]]
