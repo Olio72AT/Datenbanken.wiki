@@ -4,4 +4,6 @@ Das zugehörige [Datenbankmanagementsystem](https://de.wikipedia.org/wiki/Datenb
 
 Das relationale Datenbankmodell wurde 1970 von [Edgar F. Codd](https://de.wikipedia.org/wiki/Edgar_F._Codd) erstmals vorgeschlagen und ist bis heute trotz einiger Kritikpunkte ein etablierter Standard für [Datenbanken](https://de.wikipedia.org/wiki/Datenbank).
 
+
+## [[Entity Relationship Modell]]
 ## [[Datenbankentwurf]]
