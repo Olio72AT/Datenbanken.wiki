@@ -33,7 +33,7 @@ Bei der Abfrageoptimierung spielen [Indizes](https://de.wikipedia.org/wiki/Daten
 
 ## Anwendungsunterstützung
 
-** JEDER APPLIKATION KANN OPTIMAL IN DER AUSFÜHRUNG UNTERSTÜTZ WERDEN ** 
+### JEDER APPLIKATION KANN OPTIMAL IN DER AUSFÜHRUNG UNTERSTÜTZ WERDEN 
 
 Zur Unterstützung von Datenbankapplikationen bieten Datenbanksysteme [Trigger](https://de.wikipedia.org/wiki/Datenbanktrigger) und [Stored Procedures](https://de.wikipedia.org/wiki/Stored_Procedure) an. Ein Trigger löst eine Aktion in der Datenbank aus, wenn ein bestimmtes Ereignis eingetreten ist, häufig bei Einfüge- oder Änderungsoperationen. Stored Procedures dienen dem Ausführen von [Scripten](https://de.wikipedia.org/wiki/Skriptsprache) in der Datenbank. Da Stored Procedures innerhalb des Datenbanksystems ausgeführt werden, sind sie oft der effizienteste Weg, Daten zu manipulieren. Datenbanken, die Trigger und Stored Procedures unterstützen, heißen auch aktive Datenbanken.
 
