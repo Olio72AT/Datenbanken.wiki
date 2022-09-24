@@ -12,3 +12,10 @@ Dazu gehören:
 [[Datenbankmodelle]]
 
 > [[Open Source vs. Kommerzielle Systeme]]
+
+
+***
+
+[[Relationale Datenbanksysteme]]
+
+[[Tools]]
