@@ -25,3 +25,16 @@ Ein weiterer wichtiger Teil der Datensicherheit ist das [Transaktionskonzept](ht
 Damit Daten abgefragt und verändert werden können, stellt das DBMS eine Datenbanksprache zur Verfügung. Eine Abfrage an das Datenbanksystem wird dabei zunächst in die logischen Operationen der relationalen Algebra übersetzt. Danach werden sogenannte [Datenbankoperatoren](https://de.wikipedia.org/wiki/Datenbankoperator) ausgewählt, die die logische Operation tatsächlich auf den Daten ausführt. Die Wahl der Operatoren und die Reihenfolge ihrer Ausführung nennt man das Erstellen eines Ausführungsplans durch den [Abfrageoptimierer](https://de.wikipedia.org/wiki/Abfrageoptimierer). Der Optimierer ist ein besonders komplexer Teil der Datenbanksoftware und hat wesentlichen Einfluss auf die Effizienz des Gesamtsystems.
 
 Bei der Abfrageoptimierung spielen [Indizes](https://de.wikipedia.org/wiki/Datenbankindex) eine wichtige Rolle. Sie dienen dazu, schnell einen bestimmten Datensatz zu finden. Welche Daten einen Index erhalten, wird mit dem Datenbankschema festgelegt, kann aber später von einem Datenbankadministrator angepasst werden.
+
+## Anwendungsunterstützung
+
+Zur Unterstützung von Datenbankapplikationen bieten Datenbanksysteme [Trigger](https://de.wikipedia.org/wiki/Datenbanktrigger) und [Stored Procedures](https://de.wikipedia.org/wiki/Stored_Procedure) an. Ein Trigger löst eine Aktion in der Datenbank aus, wenn ein bestimmtes Ereignis eingetreten ist, häufig bei Einfüge- oder Änderungsoperationen. Stored Procedures dienen dem Ausführen von [Scripten](https://de.wikipedia.org/wiki/Skriptsprache) in der Datenbank. Da Stored Procedures innerhalb des Datenbanksystems ausgeführt werden, sind sie oft der effizienteste Weg, Daten zu manipulieren. Datenbanken, die Trigger und Stored Procedures unterstützen, heißen auch aktive Datenbanken.
+
+## Sprachen
+
+Eine Datenbank stellt als Schnittstelle eine [Datenbanksprache](https://de.wikipedia.org/wiki/Datenbanksprache) für die folgenden Zwecke zur Verfügung:
+
+Datenabfrage und -manipulation ([DML](https://de.wikipedia.org/wiki/Data_Manipulation_Language))
+Verwaltung der Datenbank und Definition der Datenstrukturen ([DDL](https://de.wikipedia.org/wiki/Data_Definition_Language))
+Berechtigungssteuerung ([DCL](https://de.wikipedia.org/wiki/Data_Control_Language))
+Bei den relationalen DBMS sind diese Kategorien in einer Sprache ([SQL](https://de.wikipedia.org/wiki/SQL)) vereint, bei anderen Systemen existiert aber durchaus eine Trennung in Form unterschiedlicher Sprachen.
