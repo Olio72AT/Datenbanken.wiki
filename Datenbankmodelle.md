@@ -6,7 +6,7 @@ Grundlage für die Strukturierung der Daten und ihrer Beziehungen zueinander ist
 
 * [netzwerkartig](https://de.wikipedia.org/wiki/Netzwerkdatenbank): Die Datenobjekte werden miteinander in Netzen verbunden.
 
-> > UDS (Universal Datenbank System) von [Siemens](https://de.wikipedia.org/wiki/Siemens) 
+> > UDS (Universal Datenbank System) von [Siemens](https://de.wikipedia.org/wiki/Siemens), 
 > > DMS (Database Management System) von [Sperry Univac](https://de.wikipedia.org/wiki/Sperry_Univac)
 
 * [relational](https://de.wikipedia.org/wiki/Relationale_Datenbank): Die Daten werden zeilenweise in Tabellen verwaltet. Es kann beliebige Beziehungen zwischen Daten geben. Sie werden durch Werte bestimmter Tabellenspalten festgelegt.
