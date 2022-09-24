@@ -3,3 +3,5 @@ Eine relationale Datenbank ist eine digitale [Datenbank](https://de.wikipedia.or
 Das zugehörige [Datenbankmanagementsystem](https://de.wikipedia.org/wiki/Datenbank) wird als relationales Datenbankmanagementsystem oder RDBMS (Relational Database Management System) bezeichnet. Zum Abfragen und Manipulieren der Daten wird überwiegend die Datenbanksprache [SQL](https://de.wikipedia.org/wiki/SQL) (Structured Query Language) eingesetzt, deren theoretische Grundlage die relationale Algebra ist.
 
 Das relationale Datenbankmodell wurde 1970 von [Edgar F. Codd](https://de.wikipedia.org/wiki/Edgar_F._Codd) erstmals vorgeschlagen und ist bis heute trotz einiger Kritikpunkte ein etablierter Standard für [Datenbanken](https://de.wikipedia.org/wiki/Datenbank).
+
+[[Datenbankentwurf]]
