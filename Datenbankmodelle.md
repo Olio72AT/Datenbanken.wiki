@@ -1,6 +1,6 @@
 Grundlage für die Strukturierung der Daten und ihrer Beziehungen zueinander ist das [Datenbankmodell](https://de.wikipedia.org/wiki/Datenbankmodell), das durch den DBMS-Hersteller festgelegt wird. Je nach Datenbankmodell muss das [Datenbankschema](https://de.wikipedia.org/wiki/Datenbankschema) an bestimmte Strukturierungsmöglichkeiten angepasst werden:
 
-* [hierarchisch](https://de.wikipedia.org/wiki/Hierarchische_Datenbank): Die Datenobjekte können ausschließlich in einer Eltern-Kind-Beziehung zueinander stehen.
+## * [hierarchisch](https://de.wikipedia.org/wiki/Hierarchische_Datenbank): Die Datenobjekte können ausschließlich in einer Eltern-Kind-Beziehung zueinander stehen.
 
 > > [IMS/DB](https://de.wikipedia.org/wiki/Information_Management_System) der Firma [IBM](https://de.wikipedia.org/wiki/IBM)
 
