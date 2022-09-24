@@ -17,6 +17,7 @@ Dazu gehören:
 ***
 
 [[Relationale Datenbanksysteme]]
+> [[Datenbankentwurf]]
 
 [[Tools]]
 
