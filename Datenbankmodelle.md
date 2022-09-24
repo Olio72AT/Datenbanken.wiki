@@ -16,7 +16,7 @@ Grundlage für die Strukturierung der Daten und ihrer Beziehungen zueinander ist
 
 * [objektorientiert](https://de.wikipedia.org/wiki/Objektdatenbank): Die Beziehungen zwischen Datenobjekten werden vom Datenbanksystem selbst verwaltet. Objekte können Eigenschaften und Daten von anderen Objekten erben. Beispielsweise wird eine objektorientierte Programmiersprache dazu verwendet, Klassen zu definieren. Diese werden dann mit Ihren Attributen als auch Methoden direkt in der Datenbank abgebildet. 
 
-> > MICROSOFT ENTITY FRAMEWORK 
+> > [MICROSOFT ENTITY FRAMEWORK](https://learn.microsoft.com/en-us/ef/) 
 * [dokumentenorientiert](https://de.wikipedia.org/wiki/Dokumentenorientierte_Datenbank): Die zu speichernden Objekte werden als Dokumente mit möglicherweise verschiedenen Attributen, d. h. ohne die Voraussetzung der Strukturgleichheit, gespeichert. Eine Ausprägung ist die NoSQL Datenbank. Diese verwendet nicht SQL für den Datenzugriff. Dateizugriffe sind sehr schnell. 
 
 > > NOSQL:
