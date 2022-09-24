@@ -4,10 +4,11 @@ Grundlage für die Strukturierung der Daten und ihrer Beziehungen zueinander ist
 * [netzwerkartig](https://de.wikipedia.org/wiki/Netzwerkdatenbank): Die Datenobjekte werden miteinander in Netzen verbunden.
 * [relational](https://de.wikipedia.org/wiki/Relationale_Datenbank): Die Daten werden zeilenweise in Tabellen verwaltet. Es kann beliebige Beziehungen zwischen Daten geben. Sie werden durch Werte bestimmter Tabellenspalten festgelegt.
 * [objektorientiert](https://de.wikipedia.org/wiki/Objektdatenbank): Die Beziehungen zwischen Datenobjekten werden vom Datenbanksystem selbst verwaltet. Objekte können Eigenschaften und Daten von anderen Objekten erben. Beispielsweise wird eine objektorientierte Programmiersprache dazu verwendet, Klassen zu definieren. Diese werden dann mit Ihren Attributen als auch Methoden direkt in der Datenbank abgebildet. 
+
+> > MICROSOFT ENTITY FRAMEWORK 
 * [dokumentenorientiert](https://de.wikipedia.org/wiki/Dokumentenorientierte_Datenbank): Die zu speichernden Objekte werden als Dokumente mit möglicherweise verschiedenen Attributen, d. h. ohne die Voraussetzung der Strukturgleichheit, gespeichert. Eine Ausprägung ist die NoSQL Datenbank. Diese verwendet nicht SQL für den Datenzugriff. Dateizugriffe sind sehr schnell. 
 
 > > NOSQL:
-
 > > * verzichten auf die starren Schemata der Tabellen
 > > * Key-Value-Datenbanken, Eintrage als Schlüssel und Wertepaare, z.B. Redis
 > > * Dokumentenorientierte DB, Einträge in Dokumentenform (z.B. JSON, XML in MongoDB)
