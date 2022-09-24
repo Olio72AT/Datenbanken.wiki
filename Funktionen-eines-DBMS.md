@@ -13,7 +13,7 @@ Die wesentlichen Funktionen von heutigen Datenbankmanagementsystemen sind:
 
 ## Datensicherheit
 
-**SCHUTZ VOR VERLUST UND DATENDIEBSTAHL
+**SCHUTZ VOR VERLUST UND DATENDIEBSTAHL**
 
 Das RDBMS speichert die relationalen Daten auf einem [Speichermedium](https://de.wikipedia.org/wiki/Datenspeicher). Neben den eigentlichen Daten werden ebenfalls Informationen über die [Datenbankschemata](https://de.wikipedia.org/wiki/Schema_(Informatik)) und [Zugriffsrechte](https://de.wikipedia.org/wiki/Zugriffsrecht) von Benutzern gespeichert. Letztere sind wichtig, um die [Datensicherheit](https://de.wikipedia.org/wiki/Datensicherheit) zu garantieren. Dazu gehört sowohl Schutz gegen Datenverlust als auch Schutz gegen unerlaubten Zugriff. Die Metadaten eines DBMS werden auch als das [data dictionary oder Katalog](https://de.wikipedia.org/wiki/Data-Dictionary) des Systems bezeichnet.
 
