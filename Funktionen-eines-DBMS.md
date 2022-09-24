@@ -49,6 +49,8 @@ Bei den relationalen DBMS sind diese Kategorien in einer Sprache ([SQL](https://
 
 ## Mehrbenutzerfähigkeit
 
+**JEDER NUTZER BEKOMMT NUR DIE RECHTE, DIE IHM ZUSTEHEN
+
 Für den Zugriff auf die Daten werden Berechtigungen verwaltet. Ohne Berechtigung kann die entsprechende Operation nicht durchgeführt werden.
 
 Für den (pseudo-)gleichzeitigen Zugriff mehrerer Anwendungen bzw. Anwender regelt das DBMS Konkurrenzsituationen.
