@@ -18,3 +18,10 @@ Ein weiterer wichtiger Aspekt von Datenbanken ist das Sichern des Datenbestandes
 
 ## Transaktionen
 Ein weiterer wichtiger Teil der Datensicherheit ist das [Transaktionskonzept](https://de.wikipedia.org/wiki/Transaktion_(Informatik)), das Daten gegen [Race Conditions](https://de.wikipedia.org/wiki/Race_Condition) durch den parallelen Zugriff mehrerer Benutzer schützt. Andernfalls könnten Daten von verschiedenen Benutzern gleichzeitig geändert werden. Das Ergebnis der Änderungen würde dann vom Zufall abhängen oder Daten könnten inkonsistent werden. Vereinfacht dargestellt, sperren Transaktionen Daten vorübergehend für den Zugriff durch andere Benutzer, bis eine Transaktion durch einen [Commit](https://de.wikipedia.org/wiki/Commit) beendet wird oder erfolgte Änderungen durch einen [Rollback](https://de.wikipedia.org/wiki/Rollback) unwirksam gemacht werden. Danach sind die Daten wieder für andere Transaktionen frei.
+
+## Abfrageoptimierung
+
+[Auswertungsplan](https://de.wikipedia.org/wiki/Auswertungsplan) in Form eines Operatorbaums
+Damit Daten abgefragt und verändert werden können, stellt das DBMS eine Datenbanksprache zur Verfügung. Eine Abfrage an das Datenbanksystem wird dabei zunächst in die logischen Operationen der relationalen Algebra übersetzt. Danach werden sogenannte [Datenbankoperatoren](https://de.wikipedia.org/wiki/Datenbankoperator) ausgewählt, die die logische Operation tatsächlich auf den Daten ausführt. Die Wahl der Operatoren und die Reihenfolge ihrer Ausführung nennt man das Erstellen eines Ausführungsplans durch den [Abfrageoptimierer](https://de.wikipedia.org/wiki/Abfrageoptimierer). Der Optimierer ist ein besonders komplexer Teil der Datenbanksoftware und hat wesentlichen Einfluss auf die Effizienz des Gesamtsystems.
+
+Bei der Abfrageoptimierung spielen [Indizes](https://de.wikipedia.org/wiki/Datenbankindex) eine wichtige Rolle. Sie dienen dazu, schnell einen bestimmten Datensatz zu finden. Welche Daten einen Index erhalten, wird mit dem Datenbankschema festgelegt, kann aber später von einem Datenbankadministrator angepasst werden.
