@@ -49,7 +49,7 @@ Bei den relationalen DBMS sind diese Kategorien in einer Sprache ([SQL](https://
 
 ## Mehrbenutzerfähigkeit
 
-**JEDER NUTZER BEKOMMT NUR DIE RECHTE, DIE IHM ZUSTEHEN
+**JEDER NUTZER BEKOMMT NUR DIE RECHTE, DIE IHM ZUSTEHEN**
 
 Für den Zugriff auf die Daten werden Berechtigungen verwaltet. Ohne Berechtigung kann die entsprechende Operation nicht durchgeführt werden.
 
