@@ -12,7 +12,7 @@ Grundlage für die Strukturierung der Daten und ihrer Beziehungen zueinander ist
 * [relational](https://de.wikipedia.org/wiki/Relationale_Datenbank): Die Daten werden zeilenweise in Tabellen verwaltet. Es kann beliebige Beziehungen zwischen Daten geben. Sie werden durch Werte bestimmter Tabellenspalten festgelegt.
 
 > > MYSQL, 
-> > MARIADB
+> > [MARIADB] (https://mariadb.org/)
 
 * [objektorientiert](https://de.wikipedia.org/wiki/Objektdatenbank): Die Beziehungen zwischen Datenobjekten werden vom Datenbanksystem selbst verwaltet. Objekte können Eigenschaften und Daten von anderen Objekten erben. Beispielsweise wird eine objektorientierte Programmiersprache dazu verwendet, Klassen zu definieren. Diese werden dann mit Ihren Attributen als auch Methoden direkt in der Datenbank abgebildet. 
 
