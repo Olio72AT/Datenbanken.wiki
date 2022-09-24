@@ -1,8 +1,13 @@
 Grundlage für die Strukturierung der Daten und ihrer Beziehungen zueinander ist das [Datenbankmodell](https://de.wikipedia.org/wiki/Datenbankmodell), das durch den DBMS-Hersteller festgelegt wird. Je nach Datenbankmodell muss das [Datenbankschema](https://de.wikipedia.org/wiki/Datenbankschema) an bestimmte Strukturierungsmöglichkeiten angepasst werden:
 
 * [hierarchisch](https://de.wikipedia.org/wiki/Hierarchische_Datenbank): Die Datenobjekte können ausschließlich in einer Eltern-Kind-Beziehung zueinander stehen.
+
+
+
 * [netzwerkartig](https://de.wikipedia.org/wiki/Netzwerkdatenbank): Die Datenobjekte werden miteinander in Netzen verbunden.
 
+> > UDS (Universal Datenbank System) von [Siemens](https://de.wikipedia.org/wiki/Siemens) 
+> > DMS (Database Management System) von [Sperry Univac](https://de.wikipedia.org/wiki/Sperry_Univac)
 
 * [relational](https://de.wikipedia.org/wiki/Relationale_Datenbank): Die Daten werden zeilenweise in Tabellen verwaltet. Es kann beliebige Beziehungen zwischen Daten geben. Sie werden durch Werte bestimmter Tabellenspalten festgelegt.
 
