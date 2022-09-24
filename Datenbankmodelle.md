@@ -1,8 +1,8 @@
 Grundlage für die Strukturierung der Daten und ihrer Beziehungen zueinander ist das [Datenbankmodell](https://de.wikipedia.org/wiki/Datenbankmodell), das durch den DBMS-Hersteller festgelegt wird. Je nach Datenbankmodell muss das [Datenbankschema](https://de.wikipedia.org/wiki/Datenbankschema) an bestimmte Strukturierungsmöglichkeiten angepasst werden:
 
-[hierarchisch](https://de.wikipedia.org/wiki/Hierarchische_Datenbank): Die Datenobjekte können ausschließlich in einer Eltern-Kind-Beziehung zueinander stehen.
-[netzwerkartig](https://de.wikipedia.org/wiki/Netzwerkdatenbank): Die Datenobjekte werden miteinander in Netzen verbunden.
-[relational](https://de.wikipedia.org/wiki/Relationale_Datenbank): Die Daten werden zeilenweise in Tabellen verwaltet. Es kann beliebige Beziehungen zwischen Daten geben. Sie werden durch Werte bestimmter Tabellenspalten festgelegt.
-[objektorientiert](https://de.wikipedia.org/wiki/Objektdatenbank): Die Beziehungen zwischen Datenobjekten werden vom Datenbanksystem selbst verwaltet. Objekte können Eigenschaften und Daten von anderen Objekten erben.
-[dokumentenorientiert](https://de.wikipedia.org/wiki/Dokumentenorientierte_Datenbank): Die zu speichernden Objekte werden als Dokumente mit möglicherweise verschiedenen Attributen, d. h. ohne die Voraussetzung der Strukturgleichheit, gespeichert.
-Es existiert eine Vielzahl von Misch- und Nebenformen, wie zum Beispiel das [objektrelationale](https://de.wikipedia.org/wiki/Objektrelationale_Datenbank) Modell.
+* [hierarchisch](https://de.wikipedia.org/wiki/Hierarchische_Datenbank): Die Datenobjekte können ausschließlich in einer Eltern-Kind-Beziehung zueinander stehen.
+* [netzwerkartig](https://de.wikipedia.org/wiki/Netzwerkdatenbank): Die Datenobjekte werden miteinander in Netzen verbunden.
+* [relational](https://de.wikipedia.org/wiki/Relationale_Datenbank): Die Daten werden zeilenweise in Tabellen verwaltet. Es kann beliebige Beziehungen zwischen Daten geben. Sie werden durch Werte bestimmter Tabellenspalten festgelegt.
+* [objektorientiert](https://de.wikipedia.org/wiki/Objektdatenbank): Die Beziehungen zwischen Datenobjekten werden vom Datenbanksystem selbst verwaltet. Objekte können Eigenschaften und Daten von anderen Objekten erben.
+* [dokumentenorientiert](https://de.wikipedia.org/wiki/Dokumentenorientierte_Datenbank): Die zu speichernden Objekte werden als Dokumente mit möglicherweise verschiedenen Attributen, d. h. ohne die Voraussetzung der Strukturgleichheit, gespeichert.
+* Es existiert eine Vielzahl von Misch- und Nebenformen, wie zum Beispiel das [objektrelationale](https://de.wikipedia.org/wiki/Objektrelationale_Datenbank) Modell.
