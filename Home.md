@@ -9,3 +9,5 @@ Dazu gehören:
 
 [[Funktionen eines DBMS]]
 
+[[Datenbankmodelle]]
+
