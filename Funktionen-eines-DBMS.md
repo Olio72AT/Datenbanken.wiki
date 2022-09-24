@@ -34,7 +34,8 @@ Zur Unterstützung von Datenbankapplikationen bieten Datenbanksysteme [Trigger](
 
 Eine Datenbank stellt als Schnittstelle eine [Datenbanksprache](https://de.wikipedia.org/wiki/Datenbanksprache) für die folgenden Zwecke zur Verfügung:
 
-Datenabfrage und -manipulation ([DML](https://de.wikipedia.org/wiki/Data_Manipulation_Language))
-Verwaltung der Datenbank und Definition der Datenstrukturen ([DDL](https://de.wikipedia.org/wiki/Data_Definition_Language))
-Berechtigungssteuerung ([DCL](https://de.wikipedia.org/wiki/Data_Control_Language))
+* Datenabfrage und -manipulation ([DML](https://de.wikipedia.org/wiki/Data_Manipulation_Language))
+* Verwaltung der Datenbank und Definition der Datenstrukturen ([DDL](https://de.wikipedia.org/wiki/Data_Definition_Language))
+* Berechtigungssteuerung ([DCL](https://de.wikipedia.org/wiki/Data_Control_Language))
+
 Bei den relationalen DBMS sind diese Kategorien in einer Sprache ([SQL](https://de.wikipedia.org/wiki/SQL)) vereint, bei anderen Systemen existiert aber durchaus eine Trennung in Form unterschiedlicher Sprachen.
