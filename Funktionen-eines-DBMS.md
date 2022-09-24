@@ -39,3 +39,17 @@ Eine Datenbank stellt als Schnittstelle eine [Datenbanksprache](https://de.wikip
 * Berechtigungssteuerung ([DCL](https://de.wikipedia.org/wiki/Data_Control_Language))
 
 Bei den relationalen DBMS sind diese Kategorien in einer Sprache ([SQL](https://de.wikipedia.org/wiki/SQL)) vereint, bei anderen Systemen existiert aber durchaus eine Trennung in Form unterschiedlicher Sprachen.
+
+## Mehrbenutzerfähigkeit
+
+Für den Zugriff auf die Daten werden Berechtigungen verwaltet. Ohne Berechtigung kann die entsprechende Operation nicht durchgeführt werden.
+
+Für den (pseudo-)gleichzeitigen Zugriff mehrerer Anwendungen bzw. Anwender regelt das DBMS Konkurrenzsituationen.
+
+* Es werden [Sperren](https://de.wikipedia.org/wiki/Lock) (engl. locks) verwaltet.
+* Es werden Systemprotokolle (engl. logs bzw. log files) verwaltet.
+* Die Datenbank arbeitet [transaktionsorientiert](https://de.wikipedia.org/wiki/Transaktion_(Informatik)).
+
+Diese Gruppe von Anforderungen zeichnet Datenbanksysteme im engeren Sinne gegenüber funktional erweiterten Dateisystemen aus.
+
+Fehler in einer Datenbank, die durch unzulässigen parallelen Datenbankzugriff auftreten, werden [Anomalien im Mehrbenutzerbetrieb](https://de.wikipedia.org/wiki/Anomalie_(Informatik)#Anomalien_im_Mehrbenutzerbetrieb) genannt.
