@@ -11,4 +11,4 @@ Dazu gehören:
 
 [[Datenbankmodelle]]
 
-[[Open Source vs. Kommerzielle Systeme]]
+> [[Open Source vs. Kommerzielle Systeme]]
