@@ -2,7 +2,7 @@ Grundlage für die Strukturierung der Daten und ihrer Beziehungen zueinander ist
 
 * [hierarchisch](https://de.wikipedia.org/wiki/Hierarchische_Datenbank): Die Datenobjekte können ausschließlich in einer Eltern-Kind-Beziehung zueinander stehen.
 
-
+> > [IMS/DB](https://de.wikipedia.org/wiki/Information_Management_System) der Firma [IBM](https://de.wikipedia.org/wiki/IBM)
 
 * [netzwerkartig](https://de.wikipedia.org/wiki/Netzwerkdatenbank): Die Datenobjekte werden miteinander in Netzen verbunden.
 
