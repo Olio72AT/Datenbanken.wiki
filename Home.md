@@ -6,5 +6,6 @@ Folgende Themen nehmen wir während unseres Unterrichts heuer durch.
 Dazu gehören: 
 
 [[Datenbanken allgemein]]
+
 [[Funktionen eines DBMS]]
 
