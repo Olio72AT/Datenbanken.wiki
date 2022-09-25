@@ -12,7 +12,7 @@ Da Tabellen atomar und eindeutig definiert werden müssen, ist es für den Anwen
 (Tabelle Person - gibt nur Personendaten aus. Tabelle Lieferadresse gibt nur die Lieferdetais aus.)
 
 _Somit ist es unerlässlich, Sichten zu bauen, damit in einer Datenbank-Abfrage Details aus Personen und Lieferdetails ermöglichen. -> _
-_VIEW Lieferanschrift (Vorname, Nachname, Adresse, PLZ, Ort) _
+_VIEW Lieferanschrift (Vorname, Nachname, Adresse, PLZ, Ort)_
 
 
 ***
@@ -22,4 +22,4 @@ Wie soll die **physische Struktur** der Datenbank aussehen, d. h., in welcher Fo
 
 Welche zusätzlichen Bedingungen müssen eingehalten werden, d. h., gibt es vonseiten der Anwendungen Bedingungen, Einschränkungen usw.? 
 
-_Das tatsächliche Abbild der Daten in der Datenbank. Themen sind in Themenbereiche (Entitäten) getrennt. _
+_Das tatsächliche Abbild der Daten in der Datenbank. Themen sind in Themenbereiche (Entitäten) getrennt._
