@@ -19,3 +19,6 @@ Die Werte TRUE und FALSE sind jedoch lediglich Aliase für 1 und 0. Siehe [Boole
 Zulässige Werte sind: -1.7976931348623157E+308 zu -2.2250738585072014E-308
 
 [DECIMAL](https://mariadb.com/kb/en/decimal/) - Eine gepackte "exakte" Festkommazahl. Wird mit der Gesamtzahl der Stellen (die Genauigkeit) und nach der Anzahl der Stellen nach dem Dezimalkomma (die Skala) angegeben.
+
+
+## [String Data Types](https://mariadb.com/kb/en/string-data-types/)
