@@ -15,4 +15,6 @@ Gehören zur n:m-Beziehung weitere Attribute, so wird häufig bereits im ER-Mode
 Es kann vorkommen, dass Werte-Beziehungen aktuell keine Verbindung aufweisen. (Vater XY hat keinen Sohn) Dann kann eine semantische Verbindung entstehen, muss es aber laut Datenmodellierung nicht. 
 
 
+
+
 ![2 Relationen ER Modell drawio](https://user-images.githubusercontent.com/47212214/192133852-618335cd-385b-41c9-8de5-e38460f4267c.png)
