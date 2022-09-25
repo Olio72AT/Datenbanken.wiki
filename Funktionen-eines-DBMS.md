@@ -27,7 +27,7 @@ Ein weiterer wichtiger Teil der Datensicherheit ist das [Transaktionskonzept](ht
 
 ## Abfrageoptimierung
 
-**EIN SCHNELLER ZUGRIFF AUF DIE DATEN EINER DATENBANK ERFOLDERN OPTIMIERUNG**
+**EIN SCHNELLER ZUGRIFF AUF DIE DATEN EINER DATENBANK ERFORDERN OPTIMIERUNG**
 
 [Auswertungsplan](https://de.wikipedia.org/wiki/Auswertungsplan) in Form eines Operatorbaums
 Damit Daten abgefragt und verändert werden können, stellt das DBMS eine Datenbanksprache zur Verfügung. Eine Abfrage an das Datenbanksystem wird dabei zunächst in die logischen Operationen der relationalen Algebra übersetzt. Danach werden sogenannte [Datenbankoperatoren](https://de.wikipedia.org/wiki/Datenbankoperator) ausgewählt, die die logische Operation tatsächlich auf den Daten ausführt. Die Wahl der Operatoren und die Reihenfolge ihrer Ausführung nennt man das Erstellen eines Ausführungsplans durch den [Abfrageoptimierer](https://de.wikipedia.org/wiki/Abfrageoptimierer). Der Optimierer ist ein besonders komplexer Teil der Datenbanksoftware und hat wesentlichen Einfluss auf die Effizienz des Gesamtsystems.
