@@ -12,7 +12,7 @@ Zweck der Datenbank festlegen.
 
 **1. Zweck der Datenbank: _Erfassung aller Personen / Firmen, die etwas mit der Firma zu tun haben._**
 
-**2. Alle relevanten Daten müssen in einer Tabelle erfasst sein.** 
+**2. Alle relevanten Daten müssen in EINER Tabelle erfasst sein.** 
 
 
 ![6 ER Modell - NullteNormalform drawio](https://user-images.githubusercontent.com/47212214/192138077-2ee268c0-c41f-4f24-bd35-c27b469b32e9.png)
