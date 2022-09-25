@@ -16,4 +16,6 @@ Im Rahmen der Modellierung werden aus den vorgenannten Sachverhalten gleichartig
 
 ## [Beziehungen - Relationships](Relationen)
 
+https://user-images.githubusercontent.com/47212214/192133677-be89ce0c-bb14-4a79-88a7-ed070d8f5a09.png
+
 ## [Kardinalitäten](https://github.com/Olio72AT/Datenbanken/wiki/Kardinalit%C3%A4ten)
