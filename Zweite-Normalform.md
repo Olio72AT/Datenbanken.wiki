@@ -11,3 +11,12 @@ Erklärung: Jedes nicht-primäre Attribut (nicht Teil eines Schlüssels) ist jew
 Gehen wir dabei von unserer ersten Normalform aus: 
 
 ![7 ER Modell - ErsteNormalform drawio](https://user-images.githubusercontent.com/47212214/192141108-fdb83f84-009d-44c2-b9cf-f7819471ed2a.png)
+
+
+***
+
+Kommen wir zunächst zum dem Begriff PRIMÄRSCHLÜSSEL: 
+
+Der Primärschlüssel kommt in relationalen Datenbanken zum Einsatz und wird zur eindeutigen Identifizierung eines Datensatzes verwendet. In einer normalisierten Datenbank besitzen alle Tabellen einen Primärschlüssel.
+
+Der Wert eines Primärschlüssels muss in einer Tabelle einmalig sein, da er jeden Datensatz eindeutig kennzeichnet.
