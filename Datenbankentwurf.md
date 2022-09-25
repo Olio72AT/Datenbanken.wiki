@@ -23,3 +23,11 @@ Wie soll die **physische Struktur** der Datenbank aussehen, d. h., in welcher Fo
 Welche zusätzlichen Bedingungen müssen eingehalten werden, d. h., gibt es vonseiten der Anwendungen Bedingungen, Einschränkungen usw.? 
 
 _Das tatsächliche Abbild der Daten in der Datenbank. Themen sind in Themenbereiche (Entitäten) getrennt._
+
+
+
+***
+
+Diese drei Schritte sind notwendig, um eine Datenbank zu designen. Beginnen wir mit dem 
+Konzeptionellem Design. 
+[Normalformen - 0.Normalform](Normalformen - 0.Normalform)
