@@ -1,4 +1,4 @@
-MariaDB verwendet viele Datentypen.
+MariaDB verwendet viele Datentypen. [Liste aller Typen](https://mariadb.com/kb/en/data-types/)
 
 Die gängigsten Typen sind: 
 
@@ -10,6 +10,14 @@ Die gängigsten Typen sind:
 
 Die Werte TRUE und FALSE sind jedoch lediglich Aliase für 1 und 0. Siehe [Boolesche Literale](https://mariadb.com/kb/en/sql-language-structure-boolean-literals/) sowie den [IS-Operator](https://mariadb.com/kb/en/is/) zum Testen von Werten gegen einen booleschen Wert.
 
+[SMALLINT](https://mariadb.com/kb/en/smallint/) - Eine kleine [ganze Zahl](https://mariadb.com/kb/en/sql_language-data_types-int/) . Der vorzeichenbehaftete Bereich ist -32768 bis 32767. Der vorzeichenlose Bereich ist 0 bis 65535.
+
+[INT](https://mariadb.com/kb/en/int/) - Eine Ganzzahl normaler Größe. Wenn es als UNSIGNED markiert ist, reicht es von 0 bis 4294967295, andernfalls ist sein Bereich -2147483648 bis 2147483647 (SIGNED ist die Standardeinstellung).
+
+[DOUBLE](https://mariadb.com/kb/en/double/) - A normal-size (double-precision) floating-point number (see [FLOAT](https://mariadb.com/kb/en/float/) for a single-precision floating-point number).
+
+Allowable values are:
+
+-1.7976931348623157E+308 to -2.2250738585072014E-308
 
 
-[Liste aller Typen](https://mariadb.com/kb/en/data-types/)
