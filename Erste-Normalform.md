@@ -11,3 +11,12 @@ Atomar heißt, dass **zusammengesetzte, mengenwertige oder geschachtelte Wertebe
 Ausgangsbasis der erfüllten nullten Normalform:
  
 ![6 ER Modell - NullteNormalform drawio](https://user-images.githubusercontent.com/47212214/192139313-3b73ef7c-22f9-41e7-8d99-51ca6792d3e8.png)
+
+Folgende Anomalien ergeben sich: 
+
+* Der NAME ist nicht eindeutig - Er besteht in unserem Beispiel aus Titel, Vorname und Nachnahme.
+* Die ADRESSE ist nicht eindeutig - Sie besteht aus Strasse, Postleitzahl und Ort
+* Im Feld NAMEN ergibt sich ein Widerspruch - Die Firma Mustermann GMBH ist keine Person.
+(In unserem Falle lassen wir die Firma auch als Person gelten, da es einen Ansprechpartner geben muss.)
+
+Somit ergeben sich neue Attribute:
