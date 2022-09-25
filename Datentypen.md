@@ -14,10 +14,7 @@ Die Werte TRUE und FALSE sind jedoch lediglich Aliase für 1 und 0. Siehe [Boole
 
 [INT](https://mariadb.com/kb/en/int/) - Eine Ganzzahl normaler Größe. Wenn es als UNSIGNED markiert ist, reicht es von 0 bis 4294967295, andernfalls ist sein Bereich -2147483648 bis 2147483647 (SIGNED ist die Standardeinstellung).
 
-[DOUBLE](https://mariadb.com/kb/en/double/) - A normal-size (double-precision) floating-point number (see [FLOAT](https://mariadb.com/kb/en/float/) for a single-precision floating-point number).
+[DOUBLE](https://mariadb.com/kb/en/double/) - Eine Gleitkommazahl mit normaler Größe (doppelte Genauigkeit) (siehe [FLOAT](https://mariadb.com/kb/en/float/) für eine Gleitkommazahl mit einfacher Genauigkeit).
 
-Allowable values are:
-
--1.7976931348623157E+308 to -2.2250738585072014E-308
-
+Zulässige Werte sind: -1.7976931348623157E+308 zu -2.2250738585072014E-308
 
