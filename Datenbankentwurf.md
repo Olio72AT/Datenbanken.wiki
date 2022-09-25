@@ -3,12 +3,19 @@ Ausgehend von der Betrachtung eines Ausschnitts der realen Welt werden die relev
 
 Wir verwenden dazu MS Excel und DrawIO, um Datenbankentwürfe herzustellen.
 
+
+***
+
 Welche **logische Struktur** soll die Datenbank haben, d. h., welche Sichten werden auf die Datenbank benötigt und wie können diese in einem gemeinsamen Schema zusammen-gefasst werden? 
 
 Da Tabellen atomar und eindeutig definiert werden müssen, ist es für den Anwender aber schwer erfassbar. 
 (Tabelle Person - gibt nur Personendaten aus. Tabelle Lieferadresse gibt nur die Lieferdetais aus.)
 Somit ist es unerlässlich, Sichten zu bauen, damit in einer Datenbank-Abfrage Details aus Personen und Lieferdetails ermöglichen. -> 
 VIEW Lieferanschrift (Vorname, Nachname, Adresse, PLZ, Ort) 
+
+
+***
+
 
 Wie soll die **physische Struktur** der Datenbank aussehen, d. h., in welcher Form werden die Daten gespeichert und wie soll darauf zugegriffen werden? 
 
