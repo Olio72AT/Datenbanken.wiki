@@ -7,3 +7,5 @@ Im Rahmen der Modellierung werden aus den vorgenannten Sachverhalten gleichartig
 3. Attribut: Typisierung gleichartiger Eigenschaften, z. B. Nachname, Vorname und Eintrittsdatum im Entitätstyp Angestellter. Das Attribut oder die Attributkombination, durch deren Wertausprägungen Entitäten eindeutig erkennbar sind, d. h. diese identifizieren, heißen identifizierende(s) Attribut(e); zum Beispiel ist das Attribut Projektnummer im Entitätstyp Projekt ein identifizierendes Attribut.
 
 ![3 ER Modell - Table drawio](https://user-images.githubusercontent.com/47212214/192122617-bf604299-221a-4a25-8dc8-03aaaf6981fe.png)
+
+[Datentypen] in MariaDB
