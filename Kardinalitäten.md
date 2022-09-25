@@ -12,7 +12,7 @@ Oft werden für die Bezeichnung der die n:m-Beziehung realisierenden Tabelle die
 Gehören zur n:m-Beziehung weitere Attribute, so wird häufig bereits im ER-Modell ein eigener Entitätstyp gebildet, womit zwei getrennte 1:n-Beziehungen entstehen. Beispiel: Hotel ist reserviert für Person; neuer Entitätstyp 'Reservierung' – mit n:1-Beziehungen zu Person und Hotel und weiteren Attributen wie Reservierungszeitraum, Reservierungsstatus etc.
 
 ## 0:m
-Es kann vorkommen, dass ** Werte-Beziehungen aktuell keine inhaltliche Verbindung aufweisen**. (Vater XY hat keinen Sohn) Dann kann eine semantische Verbindung entstehen, muss es aber laut Datenmodellierung nicht. 
+Es kann vorkommen, dass **Werte-Beziehungen aktuell keine inhaltliche Verbindung aufweisen**. (Vater XY hat keinen Sohn) Dann kann eine semantische Verbindung entstehen, muss es aber laut Datenmodellierung nicht. 
 
 
 
