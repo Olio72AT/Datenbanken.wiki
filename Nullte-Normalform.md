@@ -15,10 +15,11 @@ Zweck der Datenbank festlegen.
 **2. Alle relevanten Daten müssen in einer Tabelle erfasst sein.** 
 
 
-![Rechnung](https://user-images.githubusercontent.com/47212214/192138068-71e79316-36f1-49b6-b569-f975534d0a71.png)
+![6 ER Modell - NullteNormalform drawio](https://user-images.githubusercontent.com/47212214/192138077-2ee268c0-c41f-4f24-bd35-c27b469b32e9.png)
 
 ***
 
 Beispiel einer Rechnung:
 
 ![Rechnung](https://user-images.githubusercontent.com/47212214/192137044-d3b5c9c2-7a4d-495f-8f28-607334508bd0.png)
+
