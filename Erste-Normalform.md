@@ -24,3 +24,6 @@ Alle anderen Attribute sind für unseren Zweck zufriedenstellend beschrieben und
 Somit ergeben sich neue Attribute:
 
 ![7 ER Modell - ErsteNormalform drawio](https://user-images.githubusercontent.com/47212214/192140120-2632f45e-388c-44da-b4d3-ec2370802a84.png)
+
+Bemerkung: Man könnte nun die Strasse nochmals in Strasse und Hausnummer unterteilen, jedoch interessiert lediglich die Postanschrift als Ganzes.
+(Ich möchte anschließend nicht nach Hausnummern suchen, bzw. sortieren.)
