@@ -31,7 +31,7 @@ _Das tatsächliche Abbild der Daten in der Datenbank. Themen sind in Themenberei
 Diese drei Schritte sind notwendig, um eine Datenbank zu designen. Beginnen wir mit dem 
 ## Konzeptioneller Datenbankentwurf
 
-### [Nullte Normalform](NullteNormalform)
+### [Nullte Normalform](Nullte-Normalform)
 ### [Erste Normalform](ErsteNormalform)
 ### [Zweite Normalform](ZweiteNormalform)
 ### [Dritte Normalform](DritteNormalform)
