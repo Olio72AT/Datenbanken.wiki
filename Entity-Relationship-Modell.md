@@ -8,7 +8,7 @@ Im Rahmen der Modellierung werden aus den vorgenannten Sachverhalten gleichartig
 
 ![3 ER Modell - Table drawio](https://user-images.githubusercontent.com/47212214/192122617-bf604299-221a-4a25-8dc8-03aaaf6981fe.png)
 
-[Datentypen](Datentypen)
+## [Datentypen](Datentypen)
 
 
 ![4 ER Modell - Datentypen drawio](https://user-images.githubusercontent.com/47212214/192133019-d1a0c81b-4a60-43c8-982b-678eea989302.png)
