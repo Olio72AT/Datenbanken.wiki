@@ -32,3 +32,6 @@ Diese drei Schritte sind notwendig, um eine Datenbank zu designen. Beginnen wir 
 ## Konzeptioneller Datenbankentwurf
 
 [Nullte Normalform](NullteNormalform)
+[Erste Normalform](ErsteNormalform)
+[Zweite Normalform](ZweiteNormalform)
+[Dritte Normalform](DritteNormalform)
