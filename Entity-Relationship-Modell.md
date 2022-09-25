@@ -12,3 +12,6 @@ Im Rahmen der Modellierung werden aus den vorgenannten Sachverhalten gleichartig
 
 
 ![4 ER Modell - Datentypen drawio](https://user-images.githubusercontent.com/47212214/192133019-d1a0c81b-4a60-43c8-982b-678eea989302.png)
+
+
+## [BEZIEHUNGEN - RELATIONSHIPS](Relationen)
