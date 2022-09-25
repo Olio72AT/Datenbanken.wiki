@@ -17,6 +17,6 @@ Gehen wir dabei von unserer ersten Normalform aus:
 
 Kommen wir zunächst zum dem Begriff PRIMÄRSCHLÜSSEL (PK - Primary Key): 
 
-Der **Primärschlüssel kommt in relationalen Datenbanken zum Einsatz** und wird zur **eindeutigen Identifizierung eines Datensatzes verwendet**. In einer normalisierten Datenbank besitzen** alle Tabellen EINEN Primärschlüssel**.
+Der **Primärschlüssel kommt in relationalen Datenbanken zum Einsatz** und wird zur **eindeutigen Identifizierung eines Datensatzes verwendet**. In einer normalisierten Datenbank besitzen **alle Tabellen EINEN Primärschlüssel**.
 
 Der Wert eines Primärschlüssels muss in einer Tabelle **einmalig** sein, da er jeden Datensatz eindeutig kennzeichnet.
