@@ -15,6 +15,8 @@ Zweck der Datenbank festlegen.
 **2. Alle relevanten Daten müssen in einer Tabelle erfasst sein.** 
 
 
+![Rechnung](https://user-images.githubusercontent.com/47212214/192138068-71e79316-36f1-49b6-b569-f975534d0a71.png)
+
 ***
 
 Beispiel einer Rechnung:
