@@ -22,3 +22,5 @@ Folgende Anomalien ergeben sich:
 Alle anderen Attribute sind für unseren Zweck zufriedenstellend beschrieben und werden nicht verändert. 
 
 Somit ergeben sich neue Attribute:
+
+![7 ER Modell - ErsteNormalform drawio](https://user-images.githubusercontent.com/47212214/192140120-2632f45e-388c-44da-b4d3-ec2370802a84.png)
