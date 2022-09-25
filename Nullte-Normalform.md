@@ -10,7 +10,7 @@ Wie Sie sehen können, gibt es sehr viele Attribute, die zu einer Rechnung gehö
 Die Abbildung in einer Datenbank kann somit sehr schwierig werden, wenn wir nicht den 
 Zweck der Datenbank festlegen.
 
-1. Zweck der Datenbank: ###_Erfassung aller Personen / Firmen, die etwas mit der Firma zu tun haben._
+### 1. Zweck der Datenbank: _Erfassung aller Personen / Firmen, die etwas mit der Firma zu tun haben._
 
 
 
