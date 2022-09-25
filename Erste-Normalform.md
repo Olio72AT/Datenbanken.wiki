@@ -1,7 +1,8 @@
 [Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Zweite Normalform](Zweite-Normalform)
 
 ### GRUNDREGEL
-**Jedes Attribut** der Relation muss einen **ATOMAREN Wertebereich** haben, und die **Relation muss frei von Wiederholungsgruppen sein**. 
+1. **Jedes Attribut** der Relation muss einen **ATOMAREN Wertebereich** haben, und die **Relation muss frei von Wiederholungsgruppen sein**. 
+2. Die **nullte Normalform ist erfüllt**. 
 
 Atomar heißt, dass **zusammengesetzte, mengenwertige oder geschachtelte Wertebereiche** nicht erlaubt sind. In einer Relation, die sich in 1NF befindet, gibt es **kein Attribut, dessen Wertebereich in weitere (sinnvolle) Teilbereiche aufgespaltet werden kann**.
 
