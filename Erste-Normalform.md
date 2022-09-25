@@ -8,5 +8,6 @@ Atomar heißt, dass **zusammengesetzte, mengenwertige oder geschachtelte Wertebe
 
 ![RechnungPersonFirma](https://user-images.githubusercontent.com/47212214/192138987-3bfd954a-1861-4c08-9118-a4404ef8b139.png)
 
-Ausgangsbasis: 
+Ausgangsbasis:
+ 
 ![6 ER Modell - NullteNormalform drawio](https://user-images.githubusercontent.com/47212214/192139313-3b73ef7c-22f9-41e7-8d99-51ca6792d3e8.png)
