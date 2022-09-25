@@ -5,7 +5,7 @@ Hier wird der [Primärschlüssel](https://de.wikipedia.org/wiki/Prim%C3%A4rschl%
 Die Detail-Tabelle erhält eine zusätzliche Spalte, die als **Fremdschlüssel den Primärschlüssel der Haupttabelle** aufnimmt. Bei einer 1:n-Beziehung nennt man die Entität, die mehrere „Instanzen“ haben kann, also jene der n-Seite 'Mehrwertige Entität'.
 
 ## n:m
-n:m-Beziehungen können in den meisten [relationalen Datenbanken](https://de.wikipedia.org/wiki/Relationale_Datenbank) **nicht direkt umgesetzt werden**. Zur **Realisierung wird eine zusätzliche Tabelle erstellt, welche als Hilfstabelle bezeichnet wird**. Diese Hilfstabelle enthält die Primärschlüssel beider Tabellen als Fremdschlüssel. Die n:m-Beziehung wird also durch die Hilfstabelle aufgelöst, man erhält eine weitere Datenbanktabelle, die in Folge zwei unmittelbar in Relation zueinander stehende 1:n-Beziehungen realisiert.
+n:m-Beziehungen können in den meisten [relationalen Datenbanken](https://de.wikipedia.org/wiki/Relationale_Datenbank) **nicht direkt umgesetzt werden**. Zur **Realisierung wird eine zusätzliche Tabelle erstellt, welche als Hilfstabelle bezeichnet wird**. Diese **Hilfstabelle enthält die Primärschlüssel beider Tabellen als Fremdschlüssel**. Die n:m-Beziehung wird also durch die Hilfstabelle aufgelöst, man erhält eine weitere Datenbanktabelle, die in Folge zwei unmittelbar in Relation zueinander stehende 1:n-Beziehungen realisiert.
 
 Oft werden für die Bezeichnung der die n:m-Beziehung realisierenden Tabelle die Bezeichnungen der beiden daran beteiligten Tabellen verwendet; bei den Tabellen _„Student“ und „Professor“_ könnte so die zusätzliche Tabelle _„StudentProfessor“_ heißen.
 
