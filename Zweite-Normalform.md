@@ -29,7 +29,7 @@ Wir sehen, dass im dem Bezirk mit der gleichen PLZ nicht eindeutig hervorgeht, w
 
 Personen werden grundsätzlich mit dem Titel, dem Vor- und Nachnamen eindeutig identifiziert. Da keiner der drei Attribute das eindeutige Zuordnen einer Person ermöglicht, führen wir einen PK für die Person hinzu. Die Personen ID (als eindeutige Ganzzahl). 
 
-Auch die Strasse, die PLZ und der Ort, beziehen sich nicht eindeutig auf eine Person, deshalb gliedern wir sie aus. Auch hier werden wir einen PK hinzufügen, damit eine Eindeutigkeit einer Adresse besteht. (Eine Strasse könnte auch in einer anderen Stadt mit dem gleichen Namen existieren).
+Auch die Strasse, die PLZ und der Ort, beziehen sich nicht eindeutig auf eine Person, deshalb gliedern wir sie aus. Auch hier werden wir einen PK hinzufügen, damit eine Eindeutigkeit einer Adresse besteht. (Eine Strasse könnte auch in einer anderen Stadt mit dem gleichen Strassennamen existieren).
 
 Auch die Emailadresse, die Telefonnummer, nehmen einen Rückschluss auf die Person, die Homepage jedoch nicht. (Eventuell arbeiten mehrere Personen 
 in einer Firma mit der gleichen Homepage Adresse.)
