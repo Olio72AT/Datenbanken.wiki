@@ -33,3 +33,6 @@ Zulässige Werte sind: -1.7976931348623157E+308 zu -2.2250738585072014E-308
 [DATE](https://mariadb.com/kb/en/date/) - Der unterstützte Bereich ist „ 1000-01-01“ bis „ 9999-12-31“
 
 [TIME](https://mariadb.com/kb/en/time/) - MariaDB zeigt TIMEWerte im 'HH:MM:SS.ssssss'Format an, ermöglicht aber die Zuweisung von Zeiten in lockereren Formaten, einschließlich „D HH:MM:SS“, „HH:MM:SS“, „HH:MM“, „D HH:MM“, „D HH“. , 'SS' oder 'HHMMSS' sowie das Weglassen aller führenden Nullen, wenn ein Trennzeichen angegeben ist, z. B. '3:9:10'. Einzelheiten finden Sie unter [Datums- und Zeitliterale](https://mariadb.com/kb/en/date-and-time-literals/) .
+
+[DATETIME](https://mariadb.com/kb/en/datetime/) - Eine Kombination aus Datum und Uhrzeit.
+MariaDB zeigt DATETIMEWerte im ' YYYY-MM-DD HH:MM:SS.ffffff'-Format an.
