@@ -7,3 +7,7 @@
 
 ***
 Erklärung: Jedes nicht-primäre Attribut (nicht Teil eines Schlüssels) ist jeweils von allen ganzen Schlüsseln abhängig, nicht nur von einem Teil eines Schlüssels. Wichtig ist hierbei, dass die Nichtschlüsselattribute wirklich von allen Schlüsseln vollständig abhängen.
+
+Gehen wir dabei von unserer ersten Normalform aus: 
+
+![7 ER Modell - ErsteNormalform drawio](https://user-images.githubusercontent.com/47212214/192141108-fdb83f84-009d-44c2-b9cf-f7819471ed2a.png)
