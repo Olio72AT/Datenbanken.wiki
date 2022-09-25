@@ -1,4 +1,4 @@
-[Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Zweite Normalform](Zweite-Normalform)
+[Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Nullte Normalform](Nullte-Normalform) | [Zweite Normalform](Zweite-Normalform)
 
 ### GRUNDREGEL
 1. **Jedes Attribut** der Relation muss einen **ATOMAREN Wertebereich** haben, und die **Relation muss frei von Wiederholungsgruppen sein**. 
