@@ -22,3 +22,5 @@ Zulässige Werte sind: -1.7976931348623157E+308 zu -2.2250738585072014E-308
 
 
 ## [String Data Types](https://mariadb.com/kb/en/string-data-types/)
+
+[BLOB](https://mariadb.com/kb/en/blob/) - Eine BLOB Spalte mit einer maximalen Länge von 65,535( ) Bytes. Jeder Wert wird mit einem zwei Byte langen Präfix gespeichert, das die Anzahl der Bytes im Wert angibt.
