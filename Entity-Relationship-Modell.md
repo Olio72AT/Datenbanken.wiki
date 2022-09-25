@@ -19,3 +19,5 @@ Im Rahmen der Modellierung werden aus den vorgenannten Sachverhalten gleichartig
 ![3 ER Modell - Table drawio](https://user-images.githubusercontent.com/47212214/192133677-be89ce0c-bb14-4a79-88a7-ed070d8f5a09.png)
 
 ## [Kardinalitäten](https://github.com/Olio72AT/Datenbanken/wiki/Kardinalit%C3%A4ten)
+
+![3 ER Modell - Table drawio](https://user-images.githubusercontent.com/47212214/192133852-618335cd-385b-41c9-8de5-e38460f4267c.png)
