@@ -21,6 +21,8 @@ Zweck der Datenbank festlegen.
 
 Grundsätzlich wäre die NULLTE NORMALFORM erfüllt. Doch scheinen doch immer noch diverse Zusammenhänge falsch abgebildet sein. 
 Beispiel: NAME - Einerseits ist es eine Privatperson, andererseits auch zugleich eine Firma.  
+
+Weiter gehts zur [Erste Normalform](Erste-Normalform)
 ***
 
 Beispiel einer Rechnung:
