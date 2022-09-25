@@ -27,3 +27,5 @@ Somit ergeben sich neue Attribute:
 
 Bemerkung: Man könnte nun die Strasse nochmals in Strasse und Hausnummer unterteilen, jedoch interessiert lediglich die Postanschrift als Ganzes.
 (Ich möchte anschließend nicht nach Hausnummern suchen, bzw. sortieren.)
+
+**Die ERSTE NORMALFORM ist somit erfüllt.**
