@@ -19,4 +19,17 @@ Kommen wir zunächst zum dem Begriff PRIMÄRSCHLÜSSEL (PK - Primary Key):
 
 Der **Primärschlüssel kommt in relationalen Datenbanken zum Einsatz** und wird zur **eindeutigen Identifizierung eines Datensatzes verwendet**. In einer normalisierten Datenbank besitzen **alle Tabellen EINEN Primärschlüssel**.
 
-Der Wert eines Primärschlüssels muss in einer Tabelle **einmalig** sein, da er jeden Datensatz eindeutig kennzeichnet.
+Der Wert eines Primärschlüssels muss in einer Tabelle **einmalig** sein, da er jeden Datensatz eindeutig kennzeichnet. Eindeutig bedeutet, dass niemals zwei gleiche Primärschlüssel in einer Tabelle existieren dürfen. 
+
+
+***
+
+In unserem Fall beginnen wir mit der Entität Person, da sie bereits vorgegeben ist. Was identifiziert eine Person? Die Strasse? Die PLZ? Der Ort? NEIN.
+
+Personen werden grundsätzlich mit dem Titel, dem Vor- und Nachnamen eindeutig identifiziert. Da keiner der drei Attribute das eindeutige Zuordnen einer Person ermöglicht, führen wir einen PK für die Person hinzu. Die Personen ID (als eindeutige Ganzzahl).
+
+
+  
+![8 ER Modell - ZweiteNormalform A drawio](https://user-images.githubusercontent.com/47212214/192141707-c8a51c28-cc37-49fb-88bb-a60ddeaf79ea.png)
+
+
