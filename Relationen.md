@@ -5,3 +5,5 @@ Sowohl der Zusammenhang von Attributen bzw. Attributwerten innerhalb einer Tabel
 
 
 ![5 ER Modell - Keys drawio](https://user-images.githubusercontent.com/47212214/192133677-be89ce0c-bb14-4a79-88a7-ed070d8f5a09.png)
+
+[Kardinalitäten](Kardinalitäten)
