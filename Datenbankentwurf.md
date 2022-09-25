@@ -11,7 +11,7 @@ Welche **logische Struktur** soll die Datenbank haben, d. h., welche Sichten wer
 Da Tabellen atomar und eindeutig definiert werden müssen, ist es für den Anwender aber schwer erfassbar. 
 (Tabelle Person - gibt nur Personendaten aus. Tabelle Lieferadresse gibt nur die Lieferdetais aus.)
 
-_Somit ist es unerlässlich, Sichten zu bauen, damit in einer Datenbank-Abfrage Details aus Personen und Lieferdetails ermöglichen. -> _
+_Somit ist es unerlässlich, Sichten zu bauen, damit in einer Datenbank-Abfrage Details aus Personen und Lieferdetails ermöglichen. ->_
 _VIEW Lieferanschrift (Vorname, Nachname, Adresse, PLZ, Ort)_
 
 
