@@ -1,3 +1,5 @@
+### GRUNDREGEL: 
+Eine Relationstyp (Tabelle) befindet sich in der **nullten Normalform**, wenn **alle Datenelemente der realen Welt in einer Tabelle zusammengefasst** und aufgelistet sind. **Die Tabelle ist in der Nullten Normalform, d. h. unnormalisiert**.
 
 Beispiel einer Rechnung:
 
