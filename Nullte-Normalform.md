@@ -19,7 +19,7 @@ Zweck der Datenbank festlegen.
 
 ![6 ER Modell - NullteNormalform drawio](https://user-images.githubusercontent.com/47212214/192138077-2ee268c0-c41f-4f24-bd35-c27b469b32e9.png)
 
-Grundsätzlich wäre die NULLTE NORMALFORM erfüllt. Doch scheinen doch immer noch diverse Zusammenhänge falsch abgebildet sein. 
+**Grundsätzlich wäre die NULLTE NORMALFORM erfüllt.** Doch scheinen doch immer noch diverse Zusammenhänge falsch abgebildet sein. 
 Beispiel: NAME - Einerseits ist es eine Privatperson, andererseits auch zugleich eine Firma.  
 
 Weiter gehts zur [Erste Normalform](Erste-Normalform)
