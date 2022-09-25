@@ -29,5 +29,6 @@ _Das tatsächliche Abbild der Daten in der Datenbank. Themen sind in Themenberei
 ***
 
 Diese drei Schritte sind notwendig, um eine Datenbank zu designen. Beginnen wir mit dem 
-Konzeptionellem Design. 
-[Normalformen - 0.Normalform](Normalformen - 0.Normalform)
+## Konzeptionellem Design. 
+
+### [Normalformen - 0.Normalform](Normalformen - 0.Normalform)
