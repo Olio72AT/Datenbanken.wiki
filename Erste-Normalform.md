@@ -19,4 +19,6 @@ Folgende Anomalien ergeben sich:
 * Im Feld NAMEN ergibt sich ein Widerspruch - Die Firma Mustermann GMBH ist keine Person.
 (In unserem Falle lassen wir die Firma auch als Person gelten, da es einen Ansprechpartner geben muss.)
 
+Alle anderen Attribute sind für unseren Zweck zufriedenstellend beschrieben und werden nicht verändert. 
+
 Somit ergeben sich neue Attribute:
