@@ -12,7 +12,7 @@ Zweck der Datenbank festlegen.
 
 **1. Zweck der Datenbank: _Erfassung aller Personen / Firmen, die etwas mit der Firma zu tun haben._**
 
-
+**2. Alle relevanten Daten müssen in einer Tabelle erfasst sein.** 
 
 
 ***
