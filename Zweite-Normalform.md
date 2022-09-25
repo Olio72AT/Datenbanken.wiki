@@ -25,11 +25,12 @@ Der Wert eines Primärschlüssels muss in einer Tabelle **einmalig** sein, da er
 ***
 
 In unserem Fall beginnen wir mit der Entität Person, da sie bereits vorgegeben ist. Was identifiziert eine Person? Die Strasse? Die PLZ? Der Ort? NEIN.
+Wir sehen, dass im dem Bezirk mit der gleichen PLZ nicht eindeutig hervorgeht, wer dort wohnt. 
 
-Personen werden grundsätzlich mit dem Titel, dem Vor- und Nachnamen eindeutig identifiziert. Da keiner der drei Attribute das eindeutige Zuordnen einer Person ermöglicht, führen wir einen PK für die Person hinzu. Die Personen ID (als eindeutige Ganzzahl).
+Personen werden grundsätzlich mit dem Titel, dem Vor- und Nachnamen eindeutig identifiziert. Da keiner der drei Attribute das eindeutige Zuordnen einer Person ermöglicht, führen wir einen PK für die Person hinzu. Die Personen ID (als eindeutige Ganzzahl). 
+
+Auch die Emailadresse, die Telefonnummer, nehmen einen Rückschluss auf die Person, die Homepage jedoch nicht. (Eventuell arbeiten mehrere Personen 
+in einer Firma mit der gleichen Homepage Adresse.)
 
 
-  
-![8 ER Modell - ZweiteNormalform A drawio](https://user-images.githubusercontent.com/47212214/192141707-c8a51c28-cc37-49fb-88bb-a60ddeaf79ea.png)
-
-
+![8 ER Modell - ZweiteNormalform A drawio](https://user-images.githubusercontent.com/47212214/192142025-1fc2f6ff-2c68-4132-8599-290072ea341a.png)
