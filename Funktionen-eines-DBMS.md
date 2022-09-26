@@ -1,3 +1,4 @@
+[Zurück zu Home](../wiki/)
 
 Die wesentlichen Funktionen von heutigen Datenbankmanagementsystemen sind:
 
