@@ -1,3 +1,5 @@
+[Zurück zu Home](../wiki/)
+
 ## Übersicht vieler DBMS
 http://hpi.de/naumann/projects/rdbms-genealogy.html
 
