@@ -23,9 +23,9 @@ trotzdem die Gefahr birgt, dass **gleiche Daten mehrfach abgelegt** werden.
 
 ***
 
-Der ORT ist funktional der Strasse abhängig, wenn auch nicht transitiv (3.NF). 
-Der PLZ ist funktional der Strasse abhängig, wenn auch nicht transitiv (3.NF).
-Der PLZ ist funktional vom Ort abhängig, wenn auch nicht transitiv (3.NF).
+* Der ORT ist funktional der Strasse abhängig, wenn auch nicht transitiv (3.NF). 
+* Der PLZ ist funktional der Strasse abhängig, wenn auch nicht transitiv (3.NF).
+* Der PLZ ist funktional vom Ort abhängig, wenn auch nicht transitiv (3.NF).
 
 Somit KANN man diese Attribute als eigene unabhängige Entitäten betrachten: 
 
