@@ -41,6 +41,6 @@ in einer Firma mit der gleichen Homepage Adresse.)
 
 Die Entitäten (Tabellen) wurden nun geteilt in drei Bereiche. 
 
-* Jedes Attribut ist "vollfunktional" von der PersonenID abhängig. (Es gibt nur einen Primärschlüssel.)
-* Das gilt nun auch für die Adresse mit Hilfe der AdresseID.
-* Wir erinnern uns: Die Webseite www.mustermann.com können mehrere Personen gleich haben, deshalb ist www nun eine eigene Entität mit PK ID.
+* PERSONEN: Jedes Attribut ist "vollfunktional" von der Personen ID abhängig. (Es gibt nur einen Primärschlüssel.)
+* ADRESSE: Das gilt nun auch für die Adresse mit Hilfe der Adresse ID.
+* WWW: Wir erinnern uns: Die Webseite www.mustermann.com können mehrere Personen gleich haben, deshalb ist www nun eine eigene Entität mit PK ID.
