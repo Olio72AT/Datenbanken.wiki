@@ -16,6 +16,15 @@ Nehmen wir das Beispiel unserer Adressen:
 
 ![11 ER Modell - DritteNormalform A drawio](https://user-images.githubusercontent.com/47212214/192232939-79078456-8194-4790-b4e7-46ad3433a9c4.png)
 
+Gibt es NICHT-Schlüsselattribute untereinander, die Schlüssel für das andere Attribut 
+NICHT-Schlüsselattribut sein können?
+
+* Muss die Strasse _Auffenbaum 81_ immer in Wien sein? NEIN. Es könnte auch eine andere Stadt sein.
+* Muss die Strasse _Auffenbaum 81_ immer in der PLZ sein? NEIN. Es könnte auch eine andere Stadt sein, somit auch eine andere PLZ.
+* Muss die PLZ immer in Wien sein? NEIN. Es könnte auch eine andere Stadt sein.
+* Wien hat mehrere PLZ. 
+* Die PLZ hat mehrere Strassen. 
+
 
 
 
