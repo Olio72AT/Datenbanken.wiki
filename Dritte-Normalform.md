@@ -2,7 +2,7 @@
 
 ### GRUNDREGEL
 1. **KEINE TRANSTIVE ABHÄNGIGKEIT:**
-**Kein Attribut hängt gleichzeitig von einem Zweitem, als auch von einem Dritten ab innerhalb einer Entität (Tabelle). Ansonst ist sie in eine neue Entität überzuführen.** 
+**Kein Schlüssel-Attribut(PK) hängt gleichzeitig **EINDEUTIG** von einem Zweitem, als auch von einem Dritten ab innerhalb einer Entität (Tabelle). Ansonst ist sie in eine neue Entität überzuführen.** 
 2. Die **zweite Normalform ist erfüllt**. 
 
 
