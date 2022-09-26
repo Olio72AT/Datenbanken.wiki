@@ -46,7 +46,7 @@ Die Entitäten (Tabellen) wurden nun geteilt in drei Bereiche.
 
 * PERSONEN: Jedes Attribut ist "vollfunktional" von der Personen ID abhängig. (Es gibt nur einen Primärschlüssel.)
 * ADRESSE: Das gilt nun auch für die Adresse mit Hilfe der Adresse ID.
-* WWW: Wir erinnern uns: Die Webseite www.mustermann.com können mehrere Personen gleich haben, deshalb ist www nun eine eigene Entität mit PK ID.
+* WWW: Wir erinnern uns: Die Webseite www.mustermann.at können mehrere Personen gleich haben, deshalb ist www nun eine eigene Entität mit PK ID.
 
 
 ***
