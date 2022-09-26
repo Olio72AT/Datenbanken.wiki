@@ -2,7 +2,7 @@
 
 ### GRUNDREGEL
 1. **KEINE FUNKTIONALE ABHÄNGIGKEIT:**
-**Kein Nichtschlüssel-Attribut hängt gleichzeitig **funktional** von einem Zweitem Nichtschlüssel-Attribut innerhalb einer Entität (Tabelle). Ansonst ist sie in eine neue Entität überzuführen.** 
+**Kein Nichtschlüssel-Attribut hängt gleichzeitig **funktional** von einem Zweitem Nichtschlüssel-Attribut innerhalb einer Entität (Tabelle) ab. Ansonst ist sie in eine neue Entität überzuführen.** 
 2. Die **Dritte Normalform ist erfüllt**. 
 
 
