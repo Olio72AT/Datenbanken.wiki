@@ -1,3 +1,5 @@
+[Zurück zu Home](../wiki/)
+
 Grundlage für die Strukturierung der Daten und ihrer Beziehungen zueinander ist das [Datenbankmodell](https://de.wikipedia.org/wiki/Datenbankmodell), das durch den DBMS-Hersteller festgelegt wird. Je nach Datenbankmodell muss das [Datenbankschema](https://de.wikipedia.org/wiki/Datenbankschema) an bestimmte Strukturierungsmöglichkeiten angepasst werden:
 
 ## [hierarchisch](https://de.wikipedia.org/wiki/Hierarchische_Datenbank): 
