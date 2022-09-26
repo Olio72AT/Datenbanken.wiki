@@ -35,4 +35,4 @@ Diese drei Schritte sind notwendig, um eine Datenbank zu designen. Beginnen wir 
 ### [Erste Normalform](Erste-Normalform)
 ### [Zweite Normalform](Zweite-Normalform)
 ### [Dritte Normalform](Dritte-Normalform)
-### [Boyce Codd Normalform](Boyce-Codd-Normalform-%283-1-2-Normalform%29)
+### [Boyce Codd Normalform](Boyce Codd Normalform)
