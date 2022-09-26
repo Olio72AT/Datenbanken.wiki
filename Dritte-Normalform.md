@@ -21,9 +21,18 @@ NICHT-Schlüsselattribut sein können?
 
 * Muss die Strasse _Auffenbaum 81_ immer in Wien sein? NEIN. Es könnte auch eine andere Stadt sein.
 * Muss die Strasse _Auffenbaum 81_ immer in der PLZ sein? NEIN. Es könnte auch eine andere Stadt sein, somit auch eine andere PLZ.
-* Muss die PLZ immer in Wien sein? NEIN. Es könnte auch eine andere Stadt sein.
-* Wien hat mehrere PLZ. 
-* Die PLZ hat mehrere Strassen. 
+
+HALT: Könnte es nicht sein, dass die PLZ als Schlüssel für den Ort genommen werden kann? 
+(Die PLZ 3593 ist immer der Stadt Neupölla zuzuordnen. Wäre somit transitiv abhängig.)
+
+Schauen wir im Internet nach ... 
+
+https://secure.umweltbundesamt.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&d-49520-p=11&display=plain
+ 
+![image](https://user-images.githubusercontent.com/47212214/192236358-18af7880-36da-4bee-8e5f-05ccb6595e51.png)
+
+
+**SOMIT IST KEINE TRANSITIVE ABHÄNGIGKEIT ZU FINDEN. **
 
 
 
