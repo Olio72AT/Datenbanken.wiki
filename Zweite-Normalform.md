@@ -1,12 +1,12 @@
 [Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Erste Normalform](Erste-Normalform) | [Dritte Normalform](Dritte-Normalform)
 
 ### GRUNDREGEL
-1. Ein Nichtschlüssel-Attribut (Attribut, das nicht der [Schlüssel PK](https://de.wikipedia.org/wiki/Schl%C3%BCsselkandidat) ist) funktional von einer echten Teilmenge eines Schlüsselkandidaten abhängt. 
+1. Jedes nicht-primäre Attribut (nicht Teil eines [Schlüssel PK](https://de.wikipedia.org/wiki/Schl%C3%BCsselkandidat)) ist nur von einem Schlüssel innerhalb einer Entität (Tabelle) abhängig. Ansonst ist es einer anderen Entität zuzuordnen.
 2. Die **erste Normalform ist erfüllt**. 
 
 
 ***
-Erklärung: Jedes nicht-primäre Attribut (nicht Teil eines Schlüssels) ist nur von einem Schlüssel innerhalb einer Entität (Tabelle) abhängig. Ansonst ist es einer anderen Entität zuzuordnen. 
+Erklärung:  
 
 Gehen wir dabei von unserer ersten Normalform aus: 
 
