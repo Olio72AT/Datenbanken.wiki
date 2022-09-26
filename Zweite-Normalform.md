@@ -1,7 +1,7 @@
 [Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Erste Normalform](Erste-Normalform) | [Dritte Normalform](Dritte-Normalform)
 
 ### GRUNDREGEL
-1. Kein Nichtprimärattribut (Attribut, das nicht Teil eines [Schlüsselkandidaten](https://de.wikipedia.org/wiki/Schl%C3%BCsselkandidat) ist) funktional von einer echten Teilmenge eines Schlüsselkandidaten abhängt. 
+1. Ein Nichtschlüssel-Attribut (Attribut, das nicht der [Schlüssel PK](https://de.wikipedia.org/wiki/Schl%C3%BCsselkandidat) ist) funktional von einer echten Teilmenge eines Schlüsselkandidaten abhängt. 
 2. Die **erste Normalform ist erfüllt**. 
 
 
