@@ -34,7 +34,8 @@ Somit KANN man diese Attribute als eigene unabhängige Entitäten betrachten:
 ![12 ER Modell - BCNormalform drawio](https://user-images.githubusercontent.com/47212214/192249962-93b3d546-eccb-49f7-be7f-881bacc0cd62.png)
 
 
-
+Wie sie sehen können, haben wir die Boyce Codd Normalform bereits in der zweiten
+Normalform bereits einmal angewendet. Somit haben wir hier nichts mehr zu tun.  
 
 
 **SOMIT IST DIE BOYCE CODD NORMALFORM ERFÜLLT!**
