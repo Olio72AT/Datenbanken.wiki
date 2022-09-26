@@ -44,3 +44,13 @@ Die Entitäten (Tabellen) wurden nun geteilt in drei Bereiche.
 * PERSONEN: Jedes Attribut ist "vollfunktional" von der Personen ID abhängig. (Es gibt nur einen Primärschlüssel.)
 * ADRESSE: Das gilt nun auch für die Adresse mit Hilfe der Adresse ID.
 * WWW: Wir erinnern uns: Die Webseite www.mustermann.com können mehrere Personen gleich haben, deshalb ist www nun eine eigene Entität mit PK ID.
+
+
+***
+
+Was wir nun noch benötigen, ist die Verknüpfung zwischen den Entitäten. Diese realisieren wir mit PKs (Primary keys) und mit FKs (Foreign keys).
+
+![10 ER Modell - ZweiteNormalform C drawio](https://user-images.githubusercontent.com/47212214/192213208-2e8933c4-a99a-4f13-ad7f-5775d15b8fab.png)
+
+
+**DIE ZWEITE NORMALFORM IST SOMIT ERFÜLLT.**
