@@ -9,7 +9,7 @@
 ***
 Einfache Erklärung: 
 
-Die Überführung in die dritte Normalform erfolgt ähnlich wie die Überführung in die zweite Normalform (2NF), mit dem Unterschied, dass bei der 3NF auch **transitive funktionale Abhängigkeiten im Nichtschlüsselattributbereich aufgelöst** werden. **Wir wollen Redundanzen vermeiden!**
+Die Überführung in die dritte Normalform erfolgt ähnlich wie die Überführung in die zweite Normalform (2NF), mit dem Unterschied, dass bei der 3NF auch **transitive funktionale Abhängigkeiten im Nichtschlüsselattributbereich aufgelöst** werden. **Wir wollen [Redundanzen](https://www.datenbanken-verstehen.de/datenmodellierung/normalisierung/redundanz-datenbank/) vermeiden!**
 
 
 
