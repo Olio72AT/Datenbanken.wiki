@@ -2,7 +2,7 @@
 
 ### GRUNDREGEL
 1. **KEINE TRANSTIVE ABHÄNGIGKEIT:**
-**Kein Attribut hängt gleichzeitig von einem Zweitem, als auch von einem Dritten ab.** 
+**Kein Attribut hängt gleichzeitig von einem Zweitem, als auch von einem Dritten ab innerhalb einer Entität (Tabelle). Ansonst ist sie in eine neue Entität überzuführen.** 
 2. Die **zweite Normalform ist erfüllt**. 
 
 
