@@ -22,7 +22,7 @@ NICHT-Schlüsselattribut sein können?
 * Muss die Strasse _Auffenbaum 81_ immer in Wien sein? NEIN. Es könnte auch eine andere Stadt sein.
 * Muss die Strasse _Auffenbaum 81_ immer in der PLZ sein? NEIN. Es könnte auch eine andere Stadt sein, somit auch eine andere PLZ.
 
-HALT: Könnte es nicht sein, dass die PLZ als Schlüssel für den Ort genommen werden kann? 
+**HALT: Könnte es nicht sein, dass die PLZ als Schlüssel für den Ort genommen werden kann? **
 (Die PLZ 3593 ist immer der Stadt Neupölla zuzuordnen. Wäre somit transitiv abhängig.)
 
 Schauen wir im Internet nach ... 
@@ -31,6 +31,8 @@ https://secure.umweltbundesamt.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&
  
 ![image](https://user-images.githubusercontent.com/47212214/192236358-18af7880-36da-4bee-8e5f-05ccb6595e51.png)
 
+Die Lösung: NEIN, sie ist nicht transitiv abhängig, da eine PLZ auch mehrere Städte beinhalten kann. 
+Ich kann somit den Ort, die Strasse, und die PLZ nicht als eigenen Schlüssel in der Untergruppe identifizieren. 
 
 **SOMIT IST KEINE TRANSITIVE ABHÄNGIGKEIT ZU FINDEN. **
 
