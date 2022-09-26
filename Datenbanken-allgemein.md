@@ -1,4 +1,4 @@
-[Zurück zu Home]()
+[Zurück zu Home](../)
 
 Eine Datenbank, auch Datenbanksystem genannt, ist ein System zur elektronischen Datenverwaltung. Die **wesentliche Aufgabe** einer Datenbank ist es, große **Datenmengen effizient, widerspruchsfrei und dauerhaft zu speichern und benötigte Teilmengen in unterschiedlichen, bedarfsgerechten Darstellungsformen für Benutzer und Anwendungsprogramme bereitzustellen**.
 
