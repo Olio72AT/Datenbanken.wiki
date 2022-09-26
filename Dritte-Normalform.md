@@ -34,7 +34,7 @@ https://secure.umweltbundesamt.at/edm_portal/redaList.do?seqCode=598c5vaxpkprtj&
 Die Lösung: NEIN, sie ist nicht transitiv abhängig, da eine PLZ auch mehrere Städte beinhalten kann. 
 Ich kann somit den Ort, die Strasse, und die PLZ **nicht als eigenen Schlüssel in der Untergruppe identifizieren**. 
 
-**SOMIT IST KEINE TRANSITIVE ABHÄNGIGKEIT ZU FINDEN. **
+**SOMIT IST KEINE TRANSITIVE ABHÄNGIGKEIT ZU FINDEN.**
 
 
 ![10 ER Modell - ZweiteNormalform C drawio](https://user-images.githubusercontent.com/47212214/192213208-2e8933c4-a99a-4f13-ad7f-5775d15b8fab.png)
