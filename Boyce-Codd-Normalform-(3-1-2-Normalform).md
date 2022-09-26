@@ -12,5 +12,19 @@ Nehmen wir unser Beispiel zur Veranschaulichung:
 
 ![10 ER Modell - ZweiteNormalform C drawio](https://user-images.githubusercontent.com/47212214/192213208-2e8933c4-a99a-4f13-ad7f-5775d15b8fab.png)
 
+Wir haben festgestellt, dass die Entität Adresse die DRITTE NORMALFORM erfüllt, jedoch 
+trotzdem die Gefahr birgt, dass **gleiche Daten mehrfach abgelegt** werden.
+
+**PLZ und ORT** kommen mehrfach vor und sind somit **REDUNDANZEN**, da gleiche Daten OFT **in der gleichen Tabelle** abgespeichert werden. 
+
+* Wenn jemand irrtümlich in der Datenbank die Stadt ändern möchte, weil sie ab sofort "WIEN NEU" und nicht mehr "WIEN" heisst, MUSS er alle Datensätze nachziehen. **REDUNDANZEN**
+* Wenn jemand in der Datenbank einen neuen Datensatz eingibt, sich aber beim Stadtnamen irrt - "Wein" - entsteht nur einen neue Stadt, ohne dass er es wollte. **INKONSITENZEN**
+
+
+
+
+
+
+
 
 [Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Dritte Normalform](Dritte-Normalform) 
