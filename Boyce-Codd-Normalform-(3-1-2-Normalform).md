@@ -21,10 +21,22 @@ trotzdem die Gefahr birgt, dass **gleiche Daten mehrfach abgelegt** werden.
 * Wenn jemand in der Datenbank einen neuen Datensatz eingibt, sich aber beim Stadtnamen irrt - "Wein" - entsteht nun einen neue Stadt, ohne dass er es wollte. **INKONSITENZEN**
 
 
+***
+
+Der ORT ist funktional der Strasse abhängig, wenn auch nicht transitiv (3.NF). 
+Der PLZ ist funktional der Strasse abhängig, wenn auch nicht transitiv (3.NF).
+Der PLZ ist funktional vom Ort abhängig, wenn auch nicht transitiv (3.NF).
+
+Somit KANN man diese Attribute als eigene unabhängige Entitäten betrachten: 
+
+
+ 
+![12 ER Modell - BCNormalform drawio](https://user-images.githubusercontent.com/47212214/192249962-93b3d546-eccb-49f7-be7f-881bacc0cd62.png)
 
 
 
 
 
+**SOMIT IST DIE BOYCE CODD NORMALFORM ERFÜLLT!**
 
 [Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Dritte Normalform](Dritte-Normalform) 
