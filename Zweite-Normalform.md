@@ -6,7 +6,7 @@
 
 
 ***
-Erklärung: Jedes nicht-primäre Attribut (nicht Teil eines Schlüssels) ist jeweils von allen ganzen Schlüsseln abhängig, nicht nur von einem Teil eines Schlüssels. Wichtig ist hierbei, dass die Nichtschlüsselattribute wirklich von allen Schlüsseln vollständig abhängen.
+Erklärung: Jedes nicht-primäre Attribut (nicht Teil eines Schlüssels) ist nur von einem Schlüssel innerhalb einer Entität (Tabelle) abhängig. Ansonst ist es einer anderen Entität zuzuordnen. 
 
 Gehen wir dabei von unserer ersten Normalform aus: 
 
