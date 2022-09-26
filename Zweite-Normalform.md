@@ -37,4 +37,5 @@ Auch die Emailadresse, die Telefonnummer, nehmen einen Rückschluss auf die Pers
 in einer Firma mit der gleichen Homepage Adresse.)
 
 
+![9 ER Modell - ZweiteNormalform B drawio](https://user-images.githubusercontent.com/47212214/192210654-393791ca-dca2-4510-a7bd-4a32b5073b3f.png)
 
