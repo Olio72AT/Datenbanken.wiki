@@ -1,3 +1,5 @@
+[Zurück zu Home](../wiki/)
+
 Im Rahmen der Modellierung werden aus den vorgenannten Sachverhalten gleichartige Typen gebildet und im [Modell](https://de.wikipedia.org/wiki/Modell) exakt definiert und beschrieben. Diese Typen unterscheiden sich nach:
 
 1. Entitätstyp: Typisierung gleichartiger Entitäten z. B. Angestellter, Projekt, Buch, Autor, Verlag
