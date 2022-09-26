@@ -1,4 +1,4 @@
-[Zurück zu Home](../wiki/)
+[<- Zurück zu Home](../wiki/)
 
 Die wesentlichen Funktionen von heutigen Datenbankmanagementsystemen sind:
 
