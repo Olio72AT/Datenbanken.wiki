@@ -24,7 +24,10 @@ Der Wert eines Primärschlüssels muss in einer Tabelle **einmalig** sein, da er
 
 ***
 
-In unserem Fall beginnen wir mit der Entität Person, da sie bereits vorgegeben ist. Was identifiziert eine Person? Die Strasse? Die PLZ? Der Ort? NEIN.
+In unserem Fall beginnen wir mit der Entität Person, da sie bereits vorgegeben ist. 
+
+Was identifiziert eine Person? Die Strasse? Die PLZ? Der Ort? NEIN.
+
 Wir sehen, dass im dem Bezirk mit der gleichen PLZ nicht eindeutig hervorgeht, wer dort wohnt. 
 
 Personen werden grundsätzlich mit dem Titel, dem Vor- und Nachnamen eindeutig identifiziert. Da keiner der drei Attribute das eindeutige Zuordnen einer Person ermöglicht, führen wir einen PK für die Person hinzu. Die Personen ID (als eindeutige Ganzzahl).
