@@ -1,4 +1,4 @@
-[Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Zweite Normalform](Zweite-Normalform) | [Boyce Codd Normalform](BC-Normalform)
+[Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Zweite Normalform](Zweite-Normalform) | [Boyce Codd Normalform](Boyce-Codd-Normalform-%283-1-2-Normalform%29)
 
 ### GRUNDREGEL
 1. **KEINE TRANSTIVE ABHÄNGIGKEIT:**
@@ -43,4 +43,4 @@ Ich kann somit den Ort, die Strasse, und die PLZ **nicht als eigenen Schlüssel 
 
 
 
-[Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Zweite Normalform](Zweite-Normalform) | [Boyce Codd Normalform](BC-Normalform)
+[Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Zweite Normalform](Zweite-Normalform) | [Boyce Codd Normalform](Boyce-Codd-Normalform-%283-1-2-Normalform%29)
