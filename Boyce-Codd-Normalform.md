@@ -35,7 +35,7 @@ Somit KANN man diese Attribute als eigene unabhängige Entitäten betrachten:
 
 
 Wie sie sehen können, haben wir die Boyce Codd Normalform bereits in der zweiten
-Normalform bereits einmal angewendet. Somit haben wir hier nichts mehr zu tun.  
+Normalform bereits einmal für WWW angewendet. Somit haben wir hier nichts mehr zu tun.  
 
 
 **SOMIT IST DIE BOYCE CODD NORMALFORM ERFÜLLT!**
