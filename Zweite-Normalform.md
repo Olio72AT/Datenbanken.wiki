@@ -39,3 +39,8 @@ in einer Firma mit der gleichen Homepage Adresse.)
 
 ![9 ER Modell - ZweiteNormalform B drawio](https://user-images.githubusercontent.com/47212214/192210654-393791ca-dca2-4510-a7bd-4a32b5073b3f.png)
 
+Die Entitäten (Tabellen) wurden nun geteilt in drei Bereiche. 
+
+* Jedes Attribut ist "vollfunktional" von der PersonenID abhängig. (Es gibt nur einen Primärschlüssel.)
+* Das gilt nun auch für die Adresse mit Hilfe der AdresseID.
+* Wir erinnern uns: Die Webseite www.mustermann.com können mehrere Personen gleich haben, deshalb ist www nun eine eigene Entität mit PK ID.
