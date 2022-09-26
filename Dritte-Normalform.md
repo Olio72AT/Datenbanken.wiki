@@ -11,7 +11,10 @@ Einfache Erklärung:
 
 Die Überführung in die dritte Normalform erfolgt ähnlich wie die Überführung in die zweite Normalform (2NF), mit dem Unterschied, dass bei der 3NF auch **transitive funktionale Abhängigkeiten im Nichtschlüsselattributbereich aufgelöst** werden. **Wir wollen [Redundanzen](https://www.datenbanken-verstehen.de/datenmodellierung/normalisierung/redundanz-datenbank/) vermeiden!**
 
+Nehmen wir das Beispiel unserer Adressen: 
 
+
+![11 ER Modell - DritteNormalform A drawio](https://user-images.githubusercontent.com/47212214/192232939-79078456-8194-4790-b4e7-46ad3433a9c4.png)
 
 
 
