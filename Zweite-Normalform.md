@@ -57,3 +57,5 @@ Was wir nun noch benötigen, ist die Verknüpfung zwischen den Entitäten. Diese
 
 
 **DIE ZWEITE NORMALFORM IST SOMIT ERFÜLLT.**
+
+[Zurück - Konzeptioneller Datenbankentwurf](Datenbankentwurf#konzeptioneller-datenbankentwurf) | [Erste Normalform](Erste-Normalform) | [Dritte Normalform](Dritte-Normalform)
