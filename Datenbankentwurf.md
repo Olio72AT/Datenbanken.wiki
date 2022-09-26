@@ -1,3 +1,5 @@
+[Zurück zu Home](../wiki/)
+
 **Konzeptuelle Struktur:** 
 Ausgehend von der Betrachtung eines Ausschnitts der realen Welt werden die relevanten Objekte mit allen relevanten Eigenschaften und die relevanten Beziehungen zwischen ihnen erhoben, analysiert sowie **grafisch und textuell formuliert**. Grundlage dazu sind Vorgaben oder Aussagen zur gegebenen Aufgabenstellung (= Kontext), die bei Bedarf durch Erörterung mit den Auftraggebern präzisiert werden.
 
@@ -36,3 +38,5 @@ Diese drei Schritte sind notwendig, um eine Datenbank zu designen. Beginnen wir 
 ### [Zweite Normalform](Zweite-Normalform)
 ### [Dritte Normalform](Dritte-Normalform)
 ### [Boyce Codd Normalform](Boyce-Codd-Normalform)
+
+[Zurück zu Home](../wiki/)
