@@ -6,6 +6,10 @@ Ein **Datenbanksystem** besteht aus zwei Teilen: der Verwaltungssoftware, genann
 
 Die **gebräuchlichste Form einer Datenbank ist eine relationale Datenbank**. Die Struktur der Daten wird durch ein Datenbankmodell festgelegt.
 
+
+***
+
+
 Auf die Daten einer Datenbank können viele Benutzer gleichzeitig zugreifen. Das Datenbankmanagementsystem verwaltet sowohl die Daten als auch die Zugriffe darauf und sorgt dafür, dass dieselben Daten nicht gleichzeitig von mehreren Benutzern bearbeitet werden können. Auch wenn mehrere Anwendungen mit einer gemeinsamen Datenbasis arbeiten, so wird in den Anwendungsprogrammen meist nur auf einen Teil davon zugegriffen (auf eine Sicht auf die Datenbank). 
 Das Datenbankmanagementsystem ist die Software, welche die Datenbanken verwaltet. 
 
