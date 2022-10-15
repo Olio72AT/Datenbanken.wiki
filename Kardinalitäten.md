@@ -1,4 +1,4 @@
-[Zurück zu Home](../wiki/)   [[Entity Relationship Modell]]
+[Zurück zu Home](../wiki/)  | [[Entity Relationship Modell]]
 
 
 
