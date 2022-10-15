@@ -5,6 +5,7 @@ Ausgehend von der Betrachtung eines Ausschnitts der realen Welt werden die relev
 
 _Wir verwenden dazu MS Excel und DrawIO, um Datenbankentwürfe herzustellen._
 
+### Siehe [Kardinaliäten](Kardinalitäten)
 
 ***
 
