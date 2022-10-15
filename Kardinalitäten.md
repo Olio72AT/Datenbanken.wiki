@@ -1,3 +1,7 @@
+[Zurück zu Home](../wiki/)   [[Entity Relationship Modell]]
+
+
+
 ## 1:1
 Hier wird der [Primärschlüssel](https://de.wikipedia.org/wiki/Prim%C3%A4rschl%C3%BCssel) einer der beiden Tabellen als [Fremdschlüssel](https://de.wikipedia.org/wiki/Fremdschl%C3%BCssel) der anderen Tabelle in eine zusätzliche Spalte aufgenommen. Bei welcher der Tabellen das geschieht, ist technisch irrelevant. Praktisch versucht man die reale Abhängigkeit darzustellen, indem man den **Primärschlüssel der Haupttabelle** in eine **zusätzliche Spalte der Detail-Tabelle** aufnimmt. Zusätzlich muss sichergestellt werden, dass die Werte in der Spalte mit dem Fremdschlüssel nur einmal vorkommen (z. B. durch [Trigger](https://de.wikipedia.org/wiki/Datenbanktrigger), UNIQUE-[Constraints](https://de.wikipedia.org/wiki/Constraint) o. ä.).
 
