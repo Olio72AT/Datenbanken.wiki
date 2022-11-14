@@ -29,7 +29,7 @@ Wenn eine Ausgabe über mehrere Entitäten erfolgen soll, benötigt man JOINS.
 
 ### RIGHT JOIN - Es werden nur die Daten berücksichtigt, welche beide Entitäten gemeinsam haben und **alle Daten** von ENTITÄT B
 
-**SELECT * FROM A RIGHT JOIN B ON A.ID = B.ID;**
-
 
 ![17 Select Right Join drawio](https://user-images.githubusercontent.com/47212214/201788218-b4d8b034-1c13-422b-b05a-ab2a6eb634f6.png)
+
+**SELECT * FROM A RIGHT JOIN B ON A.ID = B.ID;**
