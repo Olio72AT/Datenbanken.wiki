@@ -12,3 +12,5 @@ Wenn eine Ausgabe über mehrere Entitäten erfolgen soll, benötigt man JOINS.
 
 
 ### LEFT JOIN - Es werden nur die Daten berücksichtigt, welche beide Entitäten gemeinsam haben und **alle Daten** von ENTITÄT A
+
+![16 Select Left Join drawio](https://user-images.githubusercontent.com/47212214/201787803-63a23e1d-fa26-4d64-9764-38d24f5748a1.png)
