@@ -17,6 +17,8 @@ Dazu gehören:
 [[Relationale Datenbanksysteme]]
 > [[Datenbankentwurf]]
 
+[[Data Manipulation]]
+
 [[Tools]]
 
 [[Lehrbuch]]
