@@ -9,3 +9,6 @@ Wenn eine Ausgabe über mehrere Entitäten erfolgen soll, benötigt man JOINS.
 ### INNER JOIN - Es werden nur die Daten berücksichtigt, welche beide Entitäten gemeinsam haben. 
 
 ![15 Select Inner Join drawio (1)](https://user-images.githubusercontent.com/47212214/201786783-41715742-6d2b-4351-85d6-c29fa854c86c.png)
+
+
+### LEFT JOIN - Es werden nur die Daten berücksichtigt, welche beide Entitäten gemeinsam haben und **alle Daten** von ENTITÄT A
