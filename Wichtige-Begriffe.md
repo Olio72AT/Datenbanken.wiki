@@ -34,7 +34,7 @@ Generalisierung: Generalisierung bezieht sich auf das Abstraktionsprinzip in der
 
 Aggregation: Aggregation bezieht sich auf den Prozess, bei dem Daten aus mehreren Entities zu einer einzigen, zusammengefassten Entity zusammengeführt werden. Aggregation kann verwendet werden, um Informationen zu konsolidieren und zusammenzufassen, um bessere Entscheidungen zu treffen oder um Daten besser zu verstehen.
 
-Was sind **Relationenschemas**, **Domänen**, **Schlüssel**?
+## Was sind **Relationenschemas**, **Domänen**, **Schlüssel**?
 
 Relationenschemas: Ein Relationenschema beschreibt die Struktur einer Relation (auch Tabelle genannt) in einer relationalen Datenbank. Es definiert die Attribute einer Relation (Spalten) und deren Datentypen sowie die Beziehungen zwischen den Relationen.
 
@@ -48,7 +48,7 @@ Fremdschlüssel bezieht sich auf einen Schlüssel einer anderen Relation, der in
 
 Kandidatenschlüssel ist ein Attribut oder eine Kombination von Attributen, die als Primärschlüssel verwendet werden können.
 
-Was sind **NULL-Werte**, **Transformationsregeln**?
+## Was sind **NULL-Werte**, **Transformationsregeln**?
 
 NULL-Werte: Ein NULL-Wert in einer Datenbank steht für den Fall, dass ein bestimmter Wert für ein Attribut fehlt oder nicht bekannt ist. In relationalen Datenbanken kann ein NULL-Wert verwendet werden, um unvollständige oder fehlende Daten zu kennzeichnen.
 
