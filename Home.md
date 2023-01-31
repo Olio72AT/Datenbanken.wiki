@@ -19,6 +19,8 @@ Dazu gehören:
 
 [[Data Manipulation]]
 
+[[Wichtige Begriffe]]
+
 [[Tools]]
 
 [[Lehrbuch]]
