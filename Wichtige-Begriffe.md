@@ -18,4 +18,13 @@ Integrität von Daten bezieht sich auf die Genauigkeit und Vollständigkeit der 
 
 Integrität von Daten sichert, dass keine inkonsistenten oder widersprüchlichen Informationen vorliegen und dass die Daten korrekt und aktuell sind.
 
+## Was sind **Entities**,  **Attribute**, **Beziehungen**, **Kardinalitäten**?
+
+Entities: In einer Datenbank bezieht sich das Wort "Entities" auf reale oder abstrakte Objekte, die in der Datenbank dargestellt werden. Zum Beispiel kann eine Entity eine Person, ein Produkt oder ein Unternehmen sein.
+
+Attribute: Ein Attribut beschreibt ein Merkmal oder eine Eigenschaft einer Entity. Beispiele für Attribute einer Person könnten Name, Adresse und Alter sein.
+
+Beziehungen: Beziehungen beschreiben, wie Entities miteinander verbunden sind. Zum Beispiel kann eine Beziehung zwischen einer Person und einem Unternehmen darstellen, dass die Person bei dem Unternehmen beschäftigt ist.
+
+Kardinalitäten: Kardinalitäten beschreiben die Anzahl der Entities, die an einer Beziehung beteiligt sind. Zum Beispiel kann eine Kardinalität 1:n (eins zu n) besagen, dass eine Entity (z. B. eine Person) mit mehreren anderen Entities (z. B. Projekten) verbunden ist.
 
