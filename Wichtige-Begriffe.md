@@ -28,3 +28,8 @@ Beziehungen: Beziehungen beschreiben, wie Entities miteinander verbunden sind. Z
 
 Kardinalitäten: Kardinalitäten beschreiben die Anzahl der Entities, die an einer Beziehung beteiligt sind. Zum Beispiel kann eine Kardinalität 1:n (eins zu n) besagen, dass eine Entity (z. B. eine Person) mit mehreren anderen Entities (z. B. Projekten) verbunden ist.
 
+## Was ist **Generalisierung**, **Aggregation**?
+
+Generalisierung: Generalisierung bezieht sich auf das Abstraktionsprinzip in der Datenmodellierung, bei dem ähnliche Entities zu einer höheren Ebene von Abstraktion zusammengefasst werden. Beispielsweise könnten spezifische Arten von Autos (z. B. Limousine, SUV, Cabrio) zu einer allgemeineren Entity "Auto" generalisiert werden.
+
+Aggregation: Aggregation bezieht sich auf den Prozess, bei dem Daten aus mehreren Entities zu einer einzigen, zusammengefassten Entity zusammengeführt werden. Aggregation kann verwendet werden, um Informationen zu konsolidieren und zusammenzufassen, um bessere Entscheidungen zu treffen oder um Daten besser zu verstehen.
