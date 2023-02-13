@@ -38,6 +38,8 @@ CHECK: Diese Einschränkung stellt sicher, dass eine bestimmte Bedingung für Da
 Constraints sind ein wichtiger Bestandteil des Datenbankdesigns und können verwendet werden, um sicherzustellen, dass die Daten in der Datenbank konsistent, korrekt und vollständig sind. Es ist wichtig, sorgfältig zu überlegen, welche Constraints für eine Tabelle oder eine Spalte erforderlich sind, um die Integrität der Daten in der Datenbank zu gewährleisten.
 
 [[Beispiele-Checks]]
+[[Beispiele-ForeignKeys]]
+[[Beispiele-Unique]]
 
 [INFORMATION SCHEMA](https://mariadb.com/kb/en/information-schema-tables/) - Das Information Schema in MariaDB ist eine virtuelle Datenbank, die Informationen über alle in der MariaDB-Instanz verfügbaren Datenbanken, Tabellen, Spalten, Indizes, Benutzerrechte usw. bereitstellt. Es ermöglicht es Anwendern und Administratoren, die Struktur und den Inhalt einer MariaDB-Datenbank einfach und schnell zu überprüfen. Die Daten im Information Schema werden automatisch aktualisiert, sobald sich die Datenbankstruktur ändert. Dies macht es einfach, die Struktur einer Datenbank zu verstehen und bei Bedarf Anpassungen vorzunehmen.
 
