@@ -1,4 +1,4 @@
-
+[Zurück zu Data-Definition](../wiki/Data-Definition)
 
 Referenz Optionen:  RESTRICT | CASCADE | SET NULL | NO ACTION | SET DEFAULT
 
