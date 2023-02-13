@@ -13,7 +13,6 @@ CREATE TABLE customers (
   email VARCHAR(50)
 );
 
-
 CREATE TABLE orders (
   order_id INT PRIMARY KEY,
   customer_id INT,
