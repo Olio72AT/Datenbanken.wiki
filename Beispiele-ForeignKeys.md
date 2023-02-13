@@ -23,6 +23,6 @@ CREATE TABLE orders (
 
 Wenn du dir die Foreign Key-Beziehungen in der Datenbank ansehen möchtest, kannst du den folgenden Befehl verwenden:
 
-<code>
+<pre>
 SHOW CREATE TABLE orders;
-</code>
+</pre>
