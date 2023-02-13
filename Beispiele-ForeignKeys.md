@@ -7,11 +7,13 @@
 * Dann erstelle eine Tabelle namens "orders", die eine Foreign Key-Beziehung zu einer Tabelle namens "customers" hat:
 
 <code>
+
 `CREATE TABLE customers (`
   `customer_id INT PRIMARY KEY,`
   `name VARCHAR(50),`
   `email VARCHAR(50)`
 `);`
+
 
 `CREATE TABLE orders (`
   `order_id INT PRIMARY KEY,`
@@ -19,4 +21,5 @@
   `order_date DATE,`
   `FOREIGN KEY (customer_id) REFERENCES customers(customer_id)`
 `);`
+
 </code>
