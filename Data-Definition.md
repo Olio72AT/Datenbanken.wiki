@@ -21,6 +21,20 @@ Zum Beispiel können Sie mit DROP eine Tabelle löschen, einen Primärschlüssel
 
 Es ist wichtig zu beachten, dass das Löschen von Elementen aus der Datenbank endgültig ist und nicht rückgängig gemacht werden kann. Es wird daher empfohlen, eine Datensicherung zu erstellen, bevor Sie eine DROP-Anweisung ausführen. Verwenden Sie die DROP-Anweisung sorgfältig und stellen Sie sicher, dass Sie sich der Auswirkungen bewusst sind, bevor Sie Elemente aus der Datenbank entfernen.
 
+[CONSTRAINTS](https://mariadb.com/kb/en/constraint/) - Constraints (Einschränkungen) in mariadb sind Regeln, die auf eine Tabelle oder eine Spalte angewendet werden, um sicherzustellen, dass die Daten in der Datenbank korrekt und konsistent sind. Constraints beschränken die Art und Weise, wie Daten in die Tabelle eingefügt, aktualisiert oder gelöscht werden können.
 
+Einige Beispiele für Constraints in mariadb sind:
+
+NOT NULL: Diese Einschränkung stellt sicher, dass eine Spalte nicht Null sein darf.
+
+UNIQUE: Diese Einschränkung stellt sicher, dass keine Duplikate in einer Spalte vorhanden sind.
+
+PRIMARY KEY: Diese Einschränkung stellt sicher, dass jeder Datensatz in einer Tabelle einen eindeutigen Primärschlüssel hat.
+
+FOREIGN KEY: Diese Einschränkung stellt eine Beziehung zwischen zwei Tabellen her und stellt sicher, dass ein Fremdschlüssel in einer Tabelle mit dem Primärschlüssel einer anderen Tabelle übereinstimmt.
+
+CHECK: Diese Einschränkung stellt sicher, dass eine bestimmte Bedingung für Dateneinträge in einer Spalte erfüllt ist.
+
+Constraints sind ein wichtiger Bestandteil des Datenbankdesigns und können verwendet werden, um sicherzustellen, dass die Daten in der Datenbank konsistent, korrekt und vollständig sind. Es ist wichtig, sorgfältig zu überlegen, welche Constraints für eine Tabelle oder eine Spalte erforderlich sind, um die Integrität der Daten in der Datenbank zu gewährleisten.
 
 [Zurück zu Home](../wiki/)
