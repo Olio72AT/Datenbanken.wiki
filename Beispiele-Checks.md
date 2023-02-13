@@ -1,12 +1,14 @@
+[Zurück zu Data-Definition](../wiki/Data-Definition)
+
 Hier ist ein Beispiel, wie man in MariaDB einen CHECK erstellt, überprüft und wieder löscht:
 
 1. Erstellen eines CHECKs:
 
-CREATE TABLE students (
-   id INT NOT NULL,
-   name VARCHAR(50) NOT NULL,
-   age TINYINT CHECK (age >= 18 AND age <= 35)
-);
+`CREATE TABLE students (`
+   `id INT NOT NULL,`
+   `name VARCHAR(50) NOT NULL,`
+   `age TINYINT CHECK (age >= 18 AND age <= 35)`
+`);`
 
 2. Überprüfen des CHECKs:
 
