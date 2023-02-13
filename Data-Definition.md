@@ -6,6 +6,12 @@ Data Definition wird durch SQL-Anweisungen wie CREATE TABLE, ALTER TABLE, DROP T
 
 Durch die Definition der Struktur der Datenbank werden die Daten organisiert, um effizient verwaltet und abgefragt werden zu können. Es ist ein wichtiger Teil des Datenbankdesigns und sollte sorgfältig geplant und ausgeführt werden, um eine effektive und effiziente Verwaltung von Daten in der Datenbank zu gewährleisten.
 
+Wichtig: Sichere zunächst eine bestehende Datenbank mit dem Befehl:
+
+<pre>
+mysqldump -u username -p dbname > dbname_backup.sql
+</pre>
+
 <hr>
 
 [CREATE](https://mariadb.com/kb/en/create/) - Eine Vielzahl von Datenbank relevanten Objekten, wie DATABASEs, TABLEs, VIEWs usw. können hiermit erzeugt werden. Wir beschäftigen uns hauptsächlich heuer mit den 3 genannten Typen. 
