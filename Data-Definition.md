@@ -63,6 +63,8 @@ Constraints sind ein wichtiger Bestandteil des Datenbankdesigns und können verw
 [[Beispiele-ForeignKeys]]
 [[Beispiele-Unique]]
 
+[[ForeignKeys-ReferenzOptionen]]
+
 <hr>
 
 [INFORMATION SCHEMA](https://mariadb.com/kb/en/information-schema-tables/) - Das Information Schema in MariaDB ist eine virtuelle Datenbank, die Informationen über alle in der MariaDB-Instanz verfügbaren Datenbanken, Tabellen, Spalten, Indizes, Benutzerrechte usw. bereitstellt. Es ermöglicht es Anwendern und Administratoren, die Struktur und den Inhalt einer MariaDB-Datenbank einfach und schnell zu überprüfen. Die Daten im Information Schema werden automatisch aktualisiert, sobald sich die Datenbankstruktur ändert. Dies macht es einfach, die Struktur einer Datenbank zu verstehen und bei Bedarf Anpassungen vorzunehmen.
