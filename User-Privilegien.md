@@ -36,3 +36,39 @@ TRIGGER: Erlaubt dem Benutzer, Trigger zu erstellen, zu ändern oder zu löschen
 UPDATE: Erlaubt dem Benutzer, bestehende Datensätze zu ändern.
 USAGE: Gewährt keine Privilegien, aber kann verwendet werden, um Benutzer zu erstellen, ohne ihnen Privilegien zuzuweisen.
 </pre>
+
+
+Bei MariaDB gibt es mehrere Kommandos, um Benutzerrechte zu verwalten. Die wichtigsten Kommandos sind CREATE USER, GRANT, REVOKE und SHOW GRANTS. Hier sind Beispiele für die Verwendung dieser Kommandos:
+
+**Benutzer erstellen:**
+
+`CREATE USER 'benutzername'@'host' IDENTIFIED BY 'passwort';`
+
+Ersetzen Sie 'benutzername', 'host' und 'passwort' durch die gewünschten Werte. Der Host kann entweder eine IP-Adresse, ein Domain-Name oder '%' (für jeden Host) sein.
+
+**Rechte gewähren:**
+
+`GRANT privileg1, privileg2 ON datenbank.tabelle TO 'benutzername'@'host';`
+
+Ersetzen Sie 'privileg1' und 'privileg2' durch die gewünschten Privilegien, 'datenbank' und 'tabelle' durch die entsprechende Datenbank und Tabelle und 'benutzername' und 'host' durch die zuvor angegebenen Werte. Wenn Sie alle Rechte gewähren möchten, verwenden Sie ALL PRIVILEGES anstelle der einzelnen Privilegien. Um die Rechte auf alle Datenbanken und Tabellen anzuwenden, verwenden Sie *.* anstelle von 'datenbank.tabelle'.
+
+**Rechte entziehen:**
+
+`REVOKE privileg1, privileg2 ON datenbank.tabelle FROM 'benutzername'@'host';`
+
+Ersetzen Sie 'privileg1', 'privileg2', 'datenbank', 'tabelle', 'benutzername' und 'host' entsprechend. Um alle Rechte zu entziehen, verwenden Sie ALL PRIVILEGES anstelle der einzelnen Privilegien.
+
+**Rechte anzeigen:**
+
+`SHOW GRANTS FOR 'benutzername'@'host';`
+
+Ersetzen Sie 'benutzername' und 'host' durch die gewünschten Werte, um eine Liste der Rechte für den angegebenen Benutzer anzuzeigen.
+
+Vergessen Sie nicht, die Privilegien nach jeder Änderung der Rechte zu aktualisieren, indem Sie den folgenden Befehl ausführen:
+
+`FLUSH PRIVILEGES;`
+
+**Dadurch wird sichergestellt, dass die Änderungen sofort wirksam werden.**
+
+
+
