@@ -4,7 +4,7 @@ In MariaDB gibt es eine Vielzahl von Privilegien, die Sie Benutzern gewähren od
 
 Hier sind die wichtigsten Privilegien und ihre Funktionen:
 
-`
+<pre>
 ALL PRIVILEGES: Gewährt alle Privilegien, außer dem GRANT OPTION Privileg.
 ALTER: Erlaubt dem Benutzer, Tabellenstrukturen zu ändern.
 ALTER ROUTINE: Erlaubt dem Benutzer, gespeicherte Routinen zu ändern oder zu löschen.
@@ -35,4 +35,4 @@ SUPER: Erlaubt dem Benutzer, globale Variablen zu ändern und Prozesse von ander
 TRIGGER: Erlaubt dem Benutzer, Trigger zu erstellen, zu ändern oder zu löschen.
 UPDATE: Erlaubt dem Benutzer, bestehende Datensätze zu ändern.
 USAGE: Gewährt keine Privilegien, aber kann verwendet werden, um Benutzer zu erstellen, ohne ihnen Privilegien zuzuweisen.
-`
+</pre>
