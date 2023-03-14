@@ -21,6 +21,8 @@ Dazu gehören:
 
 [[Data Definition]]
 
+[[User Privilegien]]
+
 [[Wichtige Begriffe]]
 
 [[Tools]]
